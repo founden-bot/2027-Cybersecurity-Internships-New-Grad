@@ -1,8 +1,8 @@
 # Junior and associate cybersecurity jobs
 
-96 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 26, 2026. Internships and new grad jobs are on the [first page](README.md).
+97 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 26, 2026. Internships and new grad jobs are on the [first page](README.md).
 
-## United States (63)
+## United States (64)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -57,6 +57,7 @@
 | [Cybersecurity Systems Analyst (Associate)](https://cyberjobs.cc/jobs/cybersecurity-systems-analyst-associate-45e23fad5f2d?src=github-internships) | Amentum | MacDill AFB, FL, US |  | TS/SCI, held already | Nov 3 |
 | [Junior Reverse Engineering/Vulnerability Research Engineer](https://cyberjobs.cc/jobs/junior-reverse-engineering-vulnerability-research-engineer-eecb03a41be4?src=github-internships) | Clarity Innovations | Columbus, OH | $102,200–$173,000/yr |  | Nov 2 |
 | [Career Foundation Program Associate - IT Infrastructure & Cybersecurity](https://cyberjobs.cc/jobs/career-foundation-program-associate-it-infrastructure-cybersecurity-bbd913cd18b7?src=github-internships) | Smithfield Foods | Smithfield, VA | $21.63–$31.25/hr |  | Oct 30 |
+| [IAM Operations Analyst I](https://cyberjobs.cc/jobs/iam-operations-analyst-i-1ffd55aafbc0?src=github-internships) | Upbound Group | Plano, TX |  |  | Oct 30 |
 | [Network & Security Engineer I](https://cyberjobs.cc/jobs/network-security-engineer-i-596a5924195e?src=github-internships) | maxRTE | Remote (United States) |  |  | Oct 26 |
 | [Associate Information System Security Officer](https://cyberjobs.cc/jobs/associate-information-system-security-officer-78766290b35d?src=github-internships) | Teledyne FLIR | US - Huntsville, AL |  | Clearance | Oct 26 |
 | [Associate AI Red Team Engineer](https://cyberjobs.cc/jobs/associate-ai-red-team-engineer-3a06ed3e0d6a?src=github-internships) | Carnegie Mellon Software Engineering In… | Pittsburgh, PA |  | Clearance, can be obtained | Oct 22 |
