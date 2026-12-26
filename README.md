@@ -226,6 +226,8 @@ Work whose posting takes people still enrolled: student jobs at an employer, and
 - [Interview practice](https://cyberjobs.cc/cybersecurity-interview-practice?src=github-internships): the questions security teams ask
 - [Which certifications employers ask for](https://cyberjobs.cc/cybersecurity-certifications?src=github-internships), counted in open postings
 - [What security jobs pay](https://cyberjobs.cc/cybersecurity-salary-report?src=github-internships), by specialty and level
+- Mobile app for new-role alerts: [iOS](https://apps.apple.com/us/app/cyberjobs-cybersecurity-jobs/id6835935763) and [Android](https://play.google.com/store/apps/details?id=cc.cyberjobs.twa)
+- Search these jobs from a terminal or AI assistant: [npm](https://www.npmjs.com/package/cyberjobs), [PyPI](https://pypi.org/project/cyberjobs/), or [MCP server](https://cyberjobs.cc/api/mcp?src=github-internships)
 
 More than junior? The list for SOC, GRC, cloud, AppSec and penetration testing jobs is [here](https://github.com/founden-bot/Cybersecurity-Jobs-US-Europe).
 
