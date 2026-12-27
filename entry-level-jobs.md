@@ -1,8 +1,8 @@
 # Junior and associate cybersecurity jobs
 
-97 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 26, 2026. Internships and new grad jobs are on the [first page](README.md).
+98 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 27, 2026. Internships and new grad jobs are on the [first page](README.md).
 
-## United States (64)
+## United States (65)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,8 @@
 | [Cybersecurity - Information Systems Security Officer (ISSO) / Security Operations Center…](https://cyberjobs.cc/jobs/cybersecurity-information-systems-security-officer-isso-security-operations-6aec79fb5a5c?src=github-internships) | Boeing | USA - Berkeley, MO | $86,700–$117,300/yr | Top Secret; No visa sponsorship | Dec 21 |
 | [DevSecOps Software Engineer, Phantom Works (Associate or Experienced)](https://cyberjobs.cc/jobs/devsecops-software-engineer-phantom-works-associate-or-experienced-739f8b58b7a4?src=github-internships) | hackajob | Saint Charles, United States | $91,800–$124,200/yr | Secret, can be obtained; No visa sponsorship | Dec 21 |
 | [DevSecOps Engineer I](https://cyberjobs.cc/jobs/devsecops-engineer-i-c1b84b75be5f?src=github-internships) | Esri | Redlands, CA | $79,040–$133,016/yr |  | Dec 18 |
+| [Application Security Engineer Junior](https://cyberjobs.cc/jobs/application-security-engineer-junior-aff6e951b1e0?src=github-internships) | GDIT | Ashburn, VA, US | $91,800–$124,200/yr | Public Trust, held already | Dec 17 |
+| [Network Security Engineer Junior](https://cyberjobs.cc/jobs/network-security-engineer-junior-b28108c8989a?src=github-internships) | GDIT | Ashburn, VA, US | $85,425–$115,575/yr | Public Trust, held already | Dec 17 |
 | [Junior Cyber Engineer](https://cyberjobs.cc/jobs/junior-cyber-engineer-8e293b7e6c7e?src=github-internships) | CACI | 577 FAIRFAX VA; Melbourne, FL +3 more | $69,100–$141,500/yr | TS/SCI with polygraph, held already | Dec 16 |
 | [Cloud Cybersecurity Information System Security Officer (ISSO) - Junior (5917)](https://cyberjobs.cc/jobs/cloud-cybersecurity-information-system-security-officer-isso-junior-5917-666bc4b804b0?src=github-internships) | SMX | Remote (United States) | $78,200–$130,300/yr | Secret, can be obtained; No visa sponsorship | Dec 16 |
 | [Junior Privacy Analyst](https://cyberjobs.cc/jobs/junior-privacy-analyst-e25ecc9761f1?src=github-internships) | TechOp Solutions International | Remote (Washington, District of Columbia, United States) | $40,000–$58,000/yr |  | Dec 16 |
@@ -37,7 +39,7 @@
 | [Associate Security Engineer](https://cyberjobs.cc/jobs/associate-security-engineer-8b5960d2d8cc?src=github-internships) | Surgery Partners | Brentwood, Tennessee, United States |  |  | Dec 3 |
 | [Security Operations Center (SOC) Analyst I (Night Shift)](https://cyberjobs.cc/jobs/security-operations-center-soc-analyst-i-night-shift-fa831d131284?src=github-internships) | Motorola Solutions | Schaumburg, IL | $85,000–$90,000/yr | Clearance, can be obtained; No visa sponsorship | Dec 1 |
 | [Computer Systems Security Specialist I](https://cyberjobs.cc/jobs/computer-systems-security-specialist-i-5dc143b52e6a?src=github-internships) | Prosync | Port Hueneme, California, United States | $100,000–$130,000/yr | Top Secret, can be obtained | Nov 30 |
-| [Jr. Information Systems Security Officer (SAP ISSO)](https://cyberjobs.cc/jobs/jr-information-systems-security-officer-sap-isso-c13026229f0c?src=github-internships) | RTX | US-IA-CEDAR RAPIDS-139 ~ 855 35Th St NE ~ BLDG 139 | $68,900–$131,100/yr | Secret, held already | Nov 25 |
+| [Jr. Information Systems Security Officer (SAP ISSO)](https://cyberjobs.cc/jobs/jr-information-systems-security-officer-sap-isso-c13026229f0c?src=github-internships) | RTX | Cedar Rapids, IA, US | $68,900–$131,100/yr | Secret, held already | Nov 25 |
 | [Cyber Defense Analyst - Jr (R-00264)](https://cyberjobs.cc/jobs/cyber-defense-analyst-jr-r-00264-607e92b00a32?src=github-internships) | True Zero Technologies | Washington DC |  |  | Nov 25 |
 | [Cyber Defense Incident Responders - Jr. (R-00269)](https://cyberjobs.cc/jobs/cyber-defense-incident-responders-jr-r-00269-333b15df388b?src=github-internships) | True Zero Technologies | Washington DC |  |  | Nov 25 |
 | [Associate Security Engineer - IT](https://cyberjobs.cc/jobs/associate-security-engineer-it-e7023a4fa3fd?src=github-internships) | Asymmetric Research | Remote (AMER) |  |  | Nov 24 |
@@ -56,7 +58,6 @@
 | [Software Dev Engineer I - Security Platform](https://cyberjobs.cc/jobs/software-dev-engineer-i-security-platform-ead1fee3d94e?src=github-internships) | Twitch | San Francisco, CA | $110,500–$160,000/yr |  | Nov 4 |
 | [Cybersecurity Systems Analyst (Associate)](https://cyberjobs.cc/jobs/cybersecurity-systems-analyst-associate-45e23fad5f2d?src=github-internships) | Amentum | MacDill AFB, FL, US |  | TS/SCI, held already | Nov 3 |
 | [Junior Reverse Engineering/Vulnerability Research Engineer](https://cyberjobs.cc/jobs/junior-reverse-engineering-vulnerability-research-engineer-eecb03a41be4?src=github-internships) | Clarity Innovations | Columbus, OH | $102,200–$173,000/yr |  | Nov 2 |
-| [Career Foundation Program Associate - IT Infrastructure & Cybersecurity](https://cyberjobs.cc/jobs/career-foundation-program-associate-it-infrastructure-cybersecurity-bbd913cd18b7?src=github-internships) | Smithfield Foods | Smithfield, VA | $21.63–$31.25/hr |  | Oct 30 |
 | [IAM Operations Analyst I](https://cyberjobs.cc/jobs/iam-operations-analyst-i-1ffd55aafbc0?src=github-internships) | Upbound Group | Plano, TX |  |  | Oct 30 |
 | [Network & Security Engineer I](https://cyberjobs.cc/jobs/network-security-engineer-i-596a5924195e?src=github-internships) | maxRTE | Remote (United States) |  |  | Oct 26 |
 | [Associate Information System Security Officer](https://cyberjobs.cc/jobs/associate-information-system-security-officer-78766290b35d?src=github-internships) | Teledyne FLIR | US - Huntsville, AL |  | Clearance | Oct 26 |
