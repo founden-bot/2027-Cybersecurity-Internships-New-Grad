@@ -1,8 +1,8 @@
 # Junior and associate cybersecurity jobs
 
-144 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 29, 2026. Internships and new grad jobs are on the [first page](README.md).
+143 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 29, 2026. Internships and new grad jobs are on the [first page](README.md).
 
-## United States (100)
+## United States (99)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -37,12 +37,11 @@
 | [Junior Privacy Analyst](https://cyberjobs.cc/jobs/junior-privacy-analyst-e25ecc9761f1?src=github-internships) | TechOp Solutions International | Remote (Washington, District of Columbia, United States) | $40,000–$58,000/yr |  | Dec 16 |
 | [IT Security Analyst I - Risk Management](https://cyberjobs.cc/jobs/it-security-analyst-i-risk-management-5d234d928fea?src=github-internships) | Albany Med Health System | 628 Madison Avenue Albany, NY 12208 | $64,972–$97,458/yr |  | Dec 15 |
 | [Cyber Security Engineer I](https://cyberjobs.cc/jobs/cyber-security-engineer-i-e6fdaed298a6?src=github-internships) | Amentum | Grand Junction, CO +3 more | $67,250.15–$85,147.36/yr |  | Dec 15 |
-| [Security Operations Center Analyst I](https://cyberjobs.cc/jobs/security-operations-center-analyst-i-92ad1a94977a?src=github-internships) | Hy-Vee | Corporate Office, Westown Pkwy. +2 more |  |  | Dec 15 |
 | [Junior Embedded Reverse Engineer/Vulnerability Researcher](https://cyberjobs.cc/jobs/junior-embedded-reverse-engineer-vulnerability-researcher-96d9bce46830?src=github-internships) | Battelle | Columbus, USA | $110,000–$115,000/yr | Secret, can be obtained | Dec 14 |
 | [Junior Vulnerability Researcher](https://cyberjobs.cc/jobs/junior-vulnerability-researcher-855256a3f234?src=github-internships) | Battelle | Chantilly, USA; Columbus, USA | $100,000–$115,000/yr | Secret, held already | Dec 14 |
 | [CrowdStrike Next-Gen SIEM Associate Consultant (Remote)](https://cyberjobs.cc/jobs/crowdstrike-next-gen-siem-associate-consultant-remote-6a492b2f16d0?src=github-internships) | CrowdStrike | Remote (USA - Remote) | $70,000–$95,000/yr |  | Dec 14 |
 | [Associate OT Security Analyst (US)](https://cyberjobs.cc/jobs/associate-ot-security-analyst-us-d63fb8424515?src=github-internships) | Dragos | Remote (United States) | $68,000/yr |  | Dec 14 |
-| [Junior ServiceNow Developer / Systems Administrator – IRM/GRC](https://cyberjobs.cc/jobs/junior-servicenow-developer-systems-administrator-irm-grc-acf572e092af?src=github-internships) | G2IT | United States |  | Secret, held already | Dec 12 |
+| [Junior ServiceNow Developer / Systems Administrator – IRM/GRC](https://cyberjobs.cc/jobs/junior-servicenow-developer-systems-administrator-irm-grc-acf572e092af?src=github-internships) | G2IT | United States | $65,000–$75,000/yr | Secret, held already | Dec 12 |
 | [Junior Software Engineer - Cybersecurity R&D](https://cyberjobs.cc/jobs/junior-software-engineer-cybersecurity-r-d-4d5b0ffce9a6?src=github-internships) | CACI | Florham Park, NJ, US | $79,400–$162,700/yr | Top Secret, held already | Dec 11 |
 | [Jr. Information Systems Security Officer (SAP ISSO)](https://cyberjobs.cc/jobs/jr-information-systems-security-officer-sap-isso-992d10bb24e2?src=github-internships) | Collins Aerospace via hackajob | Cedar Rapids, United States | $68,900–$131,100/yr | Secret, held already | Dec 11 |
 | [Associate Analyst Security Intelligence](https://cyberjobs.cc/jobs/associate-analyst-security-intelligence-4f40ae12223a?src=github-internships) | Sphere Entertainment Group | Las Vegas, NV | $70,000–$80,000/yr |  | Dec 11 |
@@ -107,13 +106,12 @@
 | [Cyber Security Specialist I](https://cyberjobs.cc/jobs/cyber-security-specialist-i-771a215b2760?src=github-internships) | Zachry Group | Stonington, CT +3 more |  |  | Sep 9 |
 | [Junior Cyber Security Analyst (R-00168)](https://cyberjobs.cc/jobs/junior-cyber-security-analyst-r-00168-2f7634182a74?src=github-internships) | True Zero Technologies | Fairfax County |  | Clearance | Jun 25 |
 
-## Canada (6)
+## Canada (5)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [AI Security Associate Architect](https://cyberjobs.cc/jobs/ai-security-associate-architect-8ba9cd6c663d?src=github-internships) | Thomson Reuters | Canada, Toronto, Ontario | CAD 140,000–175,000/yr |  | Dec 23 |
 | [Canada Research Chair (Tier 1 or Tier 2) in Cybersecurity (Engineering)](https://cyberjobs.cc/jobs/canada-research-chair-tier-1-or-tier-2-in-cybersecurity-engineering-587d2893690d?src=github-internships) | University of Alberta | Edmonton, AB, Canada |  |  | Dec 18 |
-| [Account Associate Cyber & Technology](https://cyberjobs.cc/jobs/account-associate-cyber-technology-d3fc51b4e7f9?src=github-internships) | HUB International | Toronto, ON | CAD 47,000–65,000/yr |  | Dec 17 |
 | [Associate Security Engineer - IT](https://cyberjobs.cc/jobs/associate-security-engineer-it-e7023a4fa3fd?src=github-internships) | Asymmetric Research | Remote (AMER) |  |  | Nov 24 |
 | [Junior Cybersecurity Specialist, Incident Response (Contract)](https://cyberjobs.cc/jobs/junior-cybersecurity-specialist-incident-response-contract-e176d2ab4ee0?src=github-internships) | Questrade | Toronto, Ontario, Canada | CAD 75,000–80,000/yr |  | Nov 22 |
 | [Future Opportunity - SOC Analyst, Junior](https://cyberjobs.cc/jobs/future-opportunity-soc-analyst-junior-a1826e010ec0?src=github-internships) | Long View Systems | Calgary, Edmonton | CAD 52,900–69,431/yr |  | Nov 19 |
@@ -135,10 +133,11 @@
 | [Security Operations Analyst (L1/L2)](https://cyberjobs.cc/jobs/security-operations-analyst-l1-l2-d650841de9b8?src=github-internships) | JustMarkets | Remote (Europe) |  |  | Sep 16 |
 | [SOC Analyst - Tier 1](https://cyberjobs.cc/jobs/soc-analyst-tier-1-280ebe7dea3a?src=github-internships) | Methods | London, England, United Kingdom |  |  | Jul 30 |
 
-## Europe (30)
+## Europe (31)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Junior Security Consultant - GRC](https://cyberjobs.cc/jobs/junior-security-consultant-grc-f38ecad3b1c6?src=github-internships) | Inetum | Lisbon, Portugal |  |  | Dec 29 |
 | [Engineering - Privacy Engineering - Associate - Athens](https://cyberjobs.cc/jobs/engineering-privacy-engineering-associate-athens-70ce3cf10923?src=github-internships) | Goldman Sachs | Athens, Attica, Greece |  |  | Dec 24 |
 | [SOC Analyst L1](https://cyberjobs.cc/jobs/soc-analyst-l1-561e1efe82d3?src=github-internships) | ELCA Informatique | Zurich, Switzerland |  |  | Dec 23 |
 | [Identity & Access Management Engineering - Software Engineer - Associate](https://cyberjobs.cc/jobs/identity-access-management-engineering-software-engineer-associate-c185b7b6f0a6?src=github-internships) | Goldman Sachs | Warsaw, Mazowieckie, Poland |  |  | Dec 22 |
