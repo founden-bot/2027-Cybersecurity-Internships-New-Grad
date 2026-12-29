@@ -1,17 +1,18 @@
 # Junior and associate cybersecurity jobs
 
-144 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 28, 2026. Internships and new grad jobs are on the [first page](README.md).
+144 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 29, 2026. Internships and new grad jobs are on the [first page](README.md).
 
 ## United States (100)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Endpoint Vulnerability Engineer I](https://cyberjobs.cc/jobs/endpoint-vulnerability-engineer-i-140e1b28a314?src=github-internships) | Foundation Medicine | Boston, MA +3 more | $78,320–$97,900/yr |  | Dec 28 |
+| [Associate Information Security Engineer](https://cyberjobs.cc/jobs/associate-information-security-engineer-770401ff3ce1?src=github-internships) | Mayo Clinic | Rochester, MN, United States | $80,184–$112,257/yr | No visa sponsorship | Dec 28 |
 | [Cyber Analyst I - ISSO](https://cyberjobs.cc/jobs/cyber-analyst-i-isso-b7bae34a8d7a?src=github-internships) | BAE Systems | Broomfield, CO +3 more | $64,926–$110,374/yr | TS/SCI with polygraph, held already | Dec 27 |
 | [IT Security Analyst I](https://cyberjobs.cc/jobs/it-security-analyst-i-4f488f9f296f?src=github-internships) | Sprouts Farmers Market | Phoenix, AZ, United States |  |  | Dec 25 |
 | [Associate Cybersecurity Analyst - Roy Utah](https://cyberjobs.cc/jobs/associate-cybersecurity-analyst-roy-utah-842659c66df6?src=github-internships) | Northrop Grumman | United States-Utah-Roy | $81,500–$122,000/yr | Top Secret, held already | Dec 24 |
 | [Associate Cyber Simulation and Assessment Engineer (Temporary)](https://cyberjobs.cc/jobs/associate-cyber-simulation-and-assessment-engineer-temporary-6c63b56d6024?src=github-internships) | Carnegie Mellon Software Engineering In… | Pittsburgh, PA |  | Clearance, held already | Dec 23 |
 | [Associate Cyber Simulation and Assessment Engineer (Temporary)](https://cyberjobs.cc/jobs/associate-cyber-simulation-and-assessment-engineer-temporary-19aa906c2bff?src=github-internships) | Carnegie Mellon University | Pittsburgh, PA |  | Clearance, held already | Dec 23 |
-| [Cybersecurity Engineer, Junior](https://cyberjobs.cc/jobs/cybersecurity-engineer-junior-2c6adeb91ec5?src=github-internships) | Cherokee Federal | Remote (Washington, DC, United States) | $104,000–$108,000/yr | Public Trust, can be obtained | Dec 23 |
 | [Junior Cyber Security Engineer](https://cyberjobs.cc/jobs/junior-cyber-security-engineer-d012a4d12fa5?src=github-internships) | CACI | Colorado Springs, CO, US | $53,100–$106,300/yr | Secret, held already | Dec 22 |
 | [Information Security Analyst I or II - Ames National Laboratory](https://cyberjobs.cc/jobs/information-security-analyst-i-or-ii-ames-national-laboratory-20a8851ef872?src=github-internships) | Iowa State University | Ames, IA |  | No visa sponsorship | Dec 22 |
 | [Cyber Defense- Disaster Recovery - Operational Resilience- Experienced Associate](https://cyberjobs.cc/jobs/cyber-defense-disaster-recovery-operational-resilience-experienced-associate-f502d78ca4bf?src=github-internships) | PwC | NY-New York; FL-Tampa; IL-Chicago; DC-Washington; TX-Dallas… | $63,000–$140,000/yr |  | Dec 22 |
@@ -48,7 +49,6 @@
 | [DevSecOps Software Engineer, Phantom Works (Associate or Experienced)](https://cyberjobs.cc/jobs/devsecops-software-engineer-phantom-works-associate-or-experienced-60091abb35b5?src=github-internships) | Boeing | USA - Saint Charles, MO; USA - Saint Louis, MO | $91,800–$124,200/yr | Secret, can be obtained; No visa sponsorship | Dec 10 |
 | [Junior GRC Analyst](https://cyberjobs.cc/jobs/junior-grc-analyst-319a764e10f8?src=github-internships) | Versana | New York, NY | $80,000–$130,000/yr |  | Dec 9 |
 | [Security Analyst I, Government Compliance](https://cyberjobs.cc/jobs/security-analyst-i-government-compliance-6184edf39f8a?src=github-internships) | Bentley Systems | Remote (Pennsylvania, United States - Remote) |  |  | Dec 8 |
-| [Associate Incident Response Analyst](https://cyberjobs.cc/jobs/associate-incident-response-analyst-3149bc585964?src=github-internships) | Coalition | Denver, CO | $86,400/yr |  | Dec 8 |
 | [Analyst/Associate, Information Security](https://cyberjobs.cc/jobs/analyst-associate-information-security-9e550b791680?src=github-internships) | Cross River | Fort Lee, New Jersey, United States | $80,000–$120,000/yr |  | Dec 4 |
 | [Cyber Security Application Associate](https://cyberjobs.cc/jobs/cyber-security-application-associate-aa072171beef?src=github-internships) | DTCC | Tampa, FL, United States | $60,000–$115,000/yr | Clearance | Dec 4 |
 | [SOC Analyst I (Remote)](https://cyberjobs.cc/jobs/soc-analyst-i-remote-d70770c66aad?src=github-internships) | Antigen Security | Remote (Flint, Michigan, United States) |  |  | Dec 3 |

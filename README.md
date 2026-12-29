@@ -1,6 +1,6 @@
 # 2027 Cybersecurity Internships, New Grad and Entry-Level Jobs
 
-344 jobs open to students, new graduates and juniors in the United States, Canada, the United Kingdom, Ireland and Europe. Read from employers' own job boards and hiring platforms, and updated twice a day, last on **December 28, 2026**. A job that closes leaves the list.
+344 jobs open to students, new graduates and juniors in the United States, Canada, the United Kingdom, Ireland and Europe. Read from employers' own job boards and hiring platforms, and updated twice a day, last on **December 29, 2026**. A job that closes leaves the list.
 
 - **[Internships and co-ops](#internships-and-co-ops)**: 150, usually $30 to $60 an hour
 - **[New grad and first jobs](#new-grad-and-first-jobs)**: 38, usually $94.4k–$200k/yr
@@ -278,6 +278,7 @@ Work whose posting takes people still enrolled: student jobs at an employer, and
 
 ## Before you apply
 
+- [Cybersecurity resume writer](https://cyberjobs.cc/cybersecurity-resume-writer?src=github-internships): get your resume and cover letter written for one security job from your experience (first resume free)
 - [Free hands-on skills tests](https://cyberjobs.cc/cybersecurity-skills-test?src=github-internships): read real logs and find what happened, with a public result you can put on a resume
 - [Interview practice](https://cyberjobs.cc/cybersecurity-interview-practice?src=github-internships): the questions security teams ask
 - [Which certifications employers ask for](https://cyberjobs.cc/cybersecurity-certifications?src=github-internships), counted in open postings
