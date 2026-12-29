@@ -1,6 +1,6 @@
 # Junior and associate cybersecurity jobs
 
-143 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 29, 2026. Internships and new grad jobs are on the [first page](README.md).
+142 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 29, 2026. Internships and new grad jobs are on the [first page](README.md).
 
 ## United States (99)
 
@@ -28,6 +28,7 @@
 | [Security Analyst I - Data and AI Security](https://cyberjobs.cc/jobs/security-analyst-i-data-and-ai-security-def5ef3a45d1?src=github-internships) | Mortenson | Minneapolis, MN, United States | $79,300–$119,100/yr | No visa sponsorship | Dec 18 |
 | [Security Analyst I - Security Engineering and Architecture](https://cyberjobs.cc/jobs/security-analyst-i-security-engineering-and-architecture-940d4c85cdc9?src=github-internships) | Mortenson | Minneapolis, MN, United States | $79,300–$119,100/yr | No visa sponsorship | Dec 18 |
 | [Data Engineer I, Veritas, Security Tools Foundation](https://cyberjobs.cc/jobs/data-engineer-i-veritas-security-tools-foundation-1306e15cda04?src=github-internships) | Amazon | Austin, TX +5 more | $101,300–$160,000/yr |  | Dec 17 |
+| [Associate Systems Security Engineer, Program Protection](https://cyberjobs.cc/jobs/associate-systems-security-engineer-program-protection-8792141ae36c?src=github-internships) | Anduril Industries | Costa Mesa, California, United States | $117,000–$154,000/yr | Top Secret, held already | Dec 17 |
 | [Application Security Engineer Junior](https://cyberjobs.cc/jobs/application-security-engineer-junior-aff6e951b1e0?src=github-internships) | GDIT | Ashburn, VA, US | $91,800–$124,200/yr | Public Trust, held already | Dec 17 |
 | [Network Security Engineer Junior](https://cyberjobs.cc/jobs/network-security-engineer-junior-b28108c8989a?src=github-internships) | GDIT | Ashburn, VA, US | $85,425–$115,575/yr | Public Trust, held already | Dec 17 |
 | [Security Engineer I, RTA Security Engineering](https://cyberjobs.cc/jobs/security-engineer-i-rta-security-engineering-2fa1aeaf8fa0?src=github-internships) | Amazon | Austin, TX +5 more | $136,000–$184,000/yr |  | Dec 16 |
@@ -78,8 +79,8 @@
 | [Jr Industrial Control System Cyber Threat Intelligence Analyst / Active Top Secret, SCI e…](https://cyberjobs.cc/jobs/jr-industrial-control-system-cyber-threat-intelligence-analyst-active-top-ee7924fa3897?src=github-internships) | Peraton | Arlington, VA, United States | $86,000–$138,000/yr | TS/SCI, held already | Nov 12 |
 | [Engineer I - Cloud Infrastructure and Security](https://cyberjobs.cc/jobs/engineer-i-cloud-infrastructure-and-security-8cb56ee2834b?src=github-internships) | University of Maine System | Orono, ME, United States | up to $70,000/yr | Clearance | Nov 12 |
 | [DevSecOps Engineering Associate](https://cyberjobs.cc/jobs/devsecops-engineering-associate-4e02ecdfec53?src=github-internships) | DTCC | Dallas, TX +3 more | $60,000–$115,000/yr | Clearance | Nov 10 |
-| [Junior AI Security Engineer/Pen Testing/Red Team](https://cyberjobs.cc/jobs/junior-ai-security-engineer-pen-testing-red-team-864733a54ccb?src=github-internships) | Motion Recruitment | Philadelphia, United States |  |  | Nov 10 |
-| [Junior to Mid level Threat and Vulnerability Management Engineer](https://cyberjobs.cc/jobs/junior-to-mid-level-threat-and-vulnerability-management-engineer-59da5c20df22?src=github-internships) | Motion Recruitment | Remote (Dallas, United States) |  |  | Nov 10 |
+| [Junior AI Security Engineer/Pen Testing/Red Team](https://cyberjobs.cc/jobs/junior-ai-security-engineer-pen-testing-red-team-864733a54ccb?src=github-internships) | Motion Recruitment | Philadelphia, PA, United States |  |  | Nov 10 |
+| [Junior to Mid level Threat and Vulnerability Management Engineer](https://cyberjobs.cc/jobs/junior-to-mid-level-threat-and-vulnerability-management-engineer-59da5c20df22?src=github-internships) | Motion Recruitment | Remote (Dallas, TX, United States) |  |  | Nov 10 |
 | [Security Control Assessor, Jr](https://cyberjobs.cc/jobs/security-control-assessor-jr-66e44a74d85c?src=github-internships) | AGE Solutions | Remote (Alexandria, Virginia +7 more) | $60,000/yr | TS/SCI, held already | Nov 9 |
 | [Software Dev Engineer I, Security Platform](https://cyberjobs.cc/jobs/software-dev-engineer-i-security-platform-c9038dfdb8b7?src=github-internships) | Amazon | Seattle, WA +5 more | $122,600–$170,000/yr |  | Nov 4 |
 | [Software Dev Engineer I - Security Platform](https://cyberjobs.cc/jobs/software-dev-engineer-i-security-platform-ead1fee3d94e?src=github-internships) | Twitch | San Francisco, CA | $110,500–$160,000/yr |  | Nov 4 |
@@ -97,7 +98,6 @@
 | [Cyber Monitoring and Incident Response Associate (SOC Analyst)](https://cyberjobs.cc/jobs/cyber-monitoring-and-incident-response-associate-soc-analyst-a92c35e1d79b?src=github-internships) | DTCC | Jersey City, NJ +3 more | $60,000–$115,000/yr | Clearance | Oct 22 |
 | [Information Security Assurance Analyst I](https://cyberjobs.cc/jobs/information-security-assurance-analyst-i-a14e62436249?src=github-internships) | Global Payments | ALPHARETTA, GEORGIA; JEFFERSONVILLE +2 more |  | No visa sponsorship | Oct 8 |
 | [Associate Cybersecurity Analyst - Junior (Local Candidates)](https://cyberjobs.cc/jobs/associate-cybersecurity-analyst-junior-local-candidates-f6fa2c05cf2e?src=github-internships) | Visa | US - Ashburn, VA | $84,500–$131,400/yr |  | Oct 7 |
-| [Level 1 SOC Analyst](https://cyberjobs.cc/jobs/level-1-soc-analyst-6fd7b8e0b12f?src=github-internships) | Defendify | Portland, Maine, United States |  |  | Oct 6 |
 | [Alert, Detection, and Response Engineer, Associate - Blackstone Cybersecurity](https://cyberjobs.cc/jobs/alert-detection-and-response-engineer-associate-blackstone-cybersecurity-c05004fa7b91?src=github-internships) | Blackstone | Miami | $110,000–$170,000/yr |  | Sep 25 |
 | [Associate/Cyber Incident Response eDiscovery (Forensic Services practice)](https://cyberjobs.cc/jobs/associate-cyber-incident-response-ediscovery-forensic-services-practice-bf8a9df42232?src=github-internships) | Charles River Associates | Boston, MA +7 more | $92,500–$100,000/yr | Sponsors visas | Sep 16 |
 | [Consulting Associate/Cyber Incident Response eDiscovery (Forensic Services practice)](https://cyberjobs.cc/jobs/consulting-associate-cyber-incident-response-ediscovery-forensic-services-a87cbb5b3f9b?src=github-internships) | Charles River Associates | Boston, MA +7 more | $100,000–$126,500/yr | Sponsors visas | Sep 16 |
@@ -133,7 +133,7 @@
 | [Security Operations Analyst (L1/L2)](https://cyberjobs.cc/jobs/security-operations-analyst-l1-l2-d650841de9b8?src=github-internships) | JustMarkets | Remote (Europe) |  |  | Sep 16 |
 | [SOC Analyst - Tier 1](https://cyberjobs.cc/jobs/soc-analyst-tier-1-280ebe7dea3a?src=github-internships) | Methods | London, England, United Kingdom |  |  | Jul 30 |
 
-## Europe (31)
+## Europe (30)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -147,7 +147,6 @@
 | [SOC Analyst L1 (N1) (100% Remoto)](https://cyberjobs.cc/jobs/soc-analyst-l1-n1-100-remoto-6960f6e3f635?src=github-internships) | knowmad mood | Remote (Madrid, Spain) |  |  | Dec 18 |
 | [Junior/Medior Managed Operational Security Consultant](https://cyberjobs.cc/jobs/junior-medior-managed-operational-security-consultant-13232dde23e6?src=github-internships) | Broadpin | Remote (Czechia; United Kingdom; Netherlands; Spain) |  |  | Dec 14 |
 | [Junior Software Developer for SAP Enterprise Threat Detection](https://cyberjobs.cc/jobs/junior-software-developer-for-sap-enterprise-threat-detection-e603c2182888?src=github-internships) | SAP | Brno, Czechia |  |  | Dec 14 |
-| [Master Thesis Student (f/m/d) – Enhance Forensic Strategy in Sovereign Environment](https://cyberjobs.cc/jobs/master-thesis-student-f-m-d-enhance-forensic-strategy-in-sovereign-environment-7fd951c131eb?src=github-internships) | SAP | St.Leon-Rot, Germany |  |  | Dec 14 |
 | [Junior Cyber Security Specialist I Networking Solutions](https://cyberjobs.cc/jobs/junior-cyber-security-specialist-i-networking-solutions-b73602004c96?src=github-internships) | Teltonika | Kaunas, Kaunas City Municipality, Lithuania |  |  | Dec 14 |
 | [Junior Software Developer for Identity and Access Governance team](https://cyberjobs.cc/jobs/junior-software-developer-for-identity-and-access-governance-team-93ec11dcc77c?src=github-internships) | SAP | Brno, Czechia |  |  | Dec 11 |
 | [Junior Information Security Officer / Młodszy/-a Ekspert/-ka ds. Bezpieczeństwa Informacji](https://cyberjobs.cc/jobs/junior-information-security-officer-m-odszy-a-ekspert-ka-ds-bezpieczenstwa-25aabcc5fd6e?src=github-internships) | CodeTwo | Jelenia Góra, dolnośląskie, Poland |  |  | Dec 8 |
