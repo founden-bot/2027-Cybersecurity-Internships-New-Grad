@@ -1,11 +1,13 @@
 # Junior and associate cybersecurity jobs
 
-142 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 29, 2026. Internships and new grad jobs are on the [first page](README.md).
+142 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 30, 2026. Internships and new grad jobs are on the [first page](README.md).
 
 ## United States (99)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Security Engineer I - SOC](https://cyberjobs.cc/jobs/security-engineer-i-soc-e4cf73b00e79?src=github-internships) | CSX | Jacksonville, FL, United States |  |  | Dec 29 |
+| [Engineering - Cloud Security - Security Architecture & Platform Engineering - Associate -…](https://cyberjobs.cc/jobs/engineering-cloud-security-security-architecture-platform-engineering-associate-d3a5e765c705?src=github-internships) | Goldman Sachs | Seattle, WA, United States |  |  | Dec 29 |
 | [Endpoint Vulnerability Engineer I](https://cyberjobs.cc/jobs/endpoint-vulnerability-engineer-i-140e1b28a314?src=github-internships) | Foundation Medicine | Boston, MA +3 more | $78,320–$97,900/yr |  | Dec 28 |
 | [Associate Information Security Engineer](https://cyberjobs.cc/jobs/associate-information-security-engineer-770401ff3ce1?src=github-internships) | Mayo Clinic | Rochester, MN, United States | $80,184–$112,257/yr | No visa sponsorship | Dec 28 |
 | [Cyber Analyst I - ISSO](https://cyberjobs.cc/jobs/cyber-analyst-i-isso-b7bae34a8d7a?src=github-internships) | BAE Systems | Broomfield, CO +3 more | $64,926–$110,374/yr | TS/SCI with polygraph, held already | Dec 27 |
@@ -21,10 +23,8 @@
 | [Security Engineer I, CLS Application Security](https://cyberjobs.cc/jobs/security-engineer-i-cls-application-security-1e2594121bd1?src=github-internships) | Amazon | Irvine, CA, United States | $136,000–$184,000/yr |  | Dec 21 |
 | [Cybersecurity - Information Systems Security Officer (ISSO) / Security Operations Center…](https://cyberjobs.cc/jobs/cybersecurity-information-systems-security-officer-isso-security-operations-6aec79fb5a5c?src=github-internships) | Boeing | USA - Berkeley, MO | $86,700–$117,300/yr | Top Secret; No visa sponsorship | Dec 21 |
 | [DevSecOps Software Engineer, Phantom Works (Associate or Experienced)](https://cyberjobs.cc/jobs/devsecops-software-engineer-phantom-works-associate-or-experienced-739f8b58b7a4?src=github-internships) | Boeing via hackajob | Saint Charles, United States | $91,800–$124,200/yr | Secret, can be obtained; No visa sponsorship | Dec 21 |
-| [Engineering - Identity & Access Management Engineering - Software Engineer - Associate](https://cyberjobs.cc/jobs/engineering-identity-access-management-engineering-software-engineer-associate-bbb8bdd6a1cd?src=github-internships) | Goldman Sachs | Dallas, TX, United States |  |  | Dec 21 |
 | [IT Governance, Risk & Compliance Analyst I](https://cyberjobs.cc/jobs/it-governance-risk-compliance-analyst-i-ce43569801e9?src=github-internships) | Plexus | Neenah, WI, United States | $58,100–$87,100/yr |  | Dec 21 |
 | [Operational Technology Cybersecurity Engineer I](https://cyberjobs.cc/jobs/operational-technology-cybersecurity-engineer-i-a1fcb637cf5c?src=github-internships) | Emerson | Escazú, San José, Costa Rica |  |  | Dec 18 |
-| [DevSecOps Engineer I](https://cyberjobs.cc/jobs/devsecops-engineer-i-c1b84b75be5f?src=github-internships) | Esri | Redlands, CA | $79,040–$133,016/yr |  | Dec 18 |
 | [Security Analyst I - Data and AI Security](https://cyberjobs.cc/jobs/security-analyst-i-data-and-ai-security-def5ef3a45d1?src=github-internships) | Mortenson | Minneapolis, MN, United States | $79,300–$119,100/yr | No visa sponsorship | Dec 18 |
 | [Security Analyst I - Security Engineering and Architecture](https://cyberjobs.cc/jobs/security-analyst-i-security-engineering-and-architecture-940d4c85cdc9?src=github-internships) | Mortenson | Minneapolis, MN, United States | $79,300–$119,100/yr | No visa sponsorship | Dec 18 |
 | [Data Engineer I, Veritas, Security Tools Foundation](https://cyberjobs.cc/jobs/data-engineer-i-veritas-security-tools-foundation-1306e15cda04?src=github-internships) | Amazon | Austin, TX +5 more | $101,300–$160,000/yr |  | Dec 17 |
