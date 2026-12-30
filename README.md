@@ -188,6 +188,7 @@ Follow one list worldwide by RSS. [Internships and co-ops](https://cyberjobs.cc/
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Security AI Engineer](https://cyberjobs.cc/jobs/security-ai-engineer-4ae3838e838d?src=github-internships) | Crowe | Remote (Chicago, IL +7 more) | $106,000–$217,000/yr | No visa sponsorship | Dec 25 |
+| [Cybersecurity Associate Engineer](https://cyberjobs.cc/jobs/cybersecurity-associate-engineer-bab52d9c3b90?src=github-internships) | Rule4 | Boulder, Colorado, United States | $70,000–$95,000/yr |  | Dec 25 |
 | [Cyber Security Data Protection Engineer (New or Recent Graduate)](https://cyberjobs.cc/jobs/cyber-security-data-protection-engineer-new-or-recent-graduate-63d6f9d9fe82?src=github-internships) | BMO | Chicago, IL, USA | $55,000–$110,000/yr |  | Dec 17 |
 | [Skillbridge Information Systems Security Officer (ISSO)](https://cyberjobs.cc/jobs/skillbridge-information-systems-security-officer-isso-9598d4b6eb8c?src=github-internships) | RTX | Cambridge, MA, US |  | TS/SCI with polygraph, held already | Dec 17 |
 | [\[2027\] Security Software Engineer, Early Career](https://cyberjobs.cc/jobs/2027-security-software-engineer-early-career-cfc438e704c2?src=github-internships) | Roblox | San Mateo, CA, United States | $153,120/yr |  | Dec 15 |
@@ -200,7 +201,6 @@ Follow one list worldwide by RSS. [Internships and co-ops](https://cyberjobs.cc/
 | [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-28e971c90131?src=github-internships) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 20 |
 | [Mission Security Engineer](https://cyberjobs.cc/jobs/mission-security-engineer-69ced30fc671?src=github-internships) | Apex | Los Angeles | $162,000–$198,000/yr | TS/SCI | Nov 11 |
 | [Career Foundation Program Associate - IT Infrastructure & Cybersecurity](https://cyberjobs.cc/jobs/career-foundation-program-associate-it-infrastructure-cybersecurity-bbd913cd18b7?src=github-internships) | Smithfield Foods | Smithfield, VA | $21.63–$31.25/hr |  | Oct 30 |
-| [Cybersecurity Associate Engineer](https://cyberjobs.cc/jobs/cybersecurity-associate-engineer-bab52d9c3b90?src=github-internships) | Rule4 | Boulder, Colorado, United States | $70,000–$95,000/yr |  | Oct 16 |
 | [Software Engineer - Product Platform Security](https://cyberjobs.cc/jobs/software-engineer-product-platform-security-5ec64355b955?src=github-internships) | Rubrik | Palo Alto, CA | $131,400–$197,200/yr |  | Oct 6 |
 | [Security Engineer – 2027 (US)](https://cyberjobs.cc/jobs/security-engineer-2027-us-b0d25510926c?src=github-internships) | Amazon | Seattle, WA, United States |  |  | Sep 22 |
 | [New Graduate Engineer, Security Software (Starshield)](https://cyberjobs.cc/jobs/new-graduate-engineer-security-software-starshield-890c23266e10?src=github-internships) | SpaceX | Hawthorne, CA | $130,000–$160,000/yr | TS/SCI, held already | Sep 11 |
