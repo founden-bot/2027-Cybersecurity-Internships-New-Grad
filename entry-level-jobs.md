@@ -2,7 +2,7 @@
 
 140 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 31, 2026. Internships and new grad jobs are on the [first page](README.md).
 
-## United States (97)
+## United States (96)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -82,7 +82,6 @@
 | [Security Control Assessor, Jr](https://cyberjobs.cc/jobs/security-control-assessor-jr-66e44a74d85c?src=github-internships) | AGE Solutions | Remote (Alexandria, Virginia +7 more) | $60,000/yr | TS/SCI, held already | Nov 9 |
 | [Software Dev Engineer I, Security Platform](https://cyberjobs.cc/jobs/software-dev-engineer-i-security-platform-c9038dfdb8b7?src=github-internships) | Amazon | Seattle, WA +5 more | $122,600–$170,000/yr |  | Nov 4 |
 | [Software Dev Engineer I - Security Platform](https://cyberjobs.cc/jobs/software-dev-engineer-i-security-platform-ead1fee3d94e?src=github-internships) | Twitch | San Francisco, CA | $110,500–$160,000/yr |  | Nov 4 |
-| [Cybersecurity Systems Analyst (Associate)](https://cyberjobs.cc/jobs/cybersecurity-systems-analyst-associate-45e23fad5f2d?src=github-internships) | Amentum | MacDill AFB, FL, US |  | TS/SCI, held already | Nov 3 |
 | [HTM Associate Information Security Engineer](https://cyberjobs.cc/jobs/htm-associate-information-security-engineer-b222a2173c60?src=github-internships) | Mayo Clinic | Eau Claire, WI, United States | $80,184–$112,257/yr |  | Nov 3 |
 | [Junior Reverse Engineering/Vulnerability Research Engineer](https://cyberjobs.cc/jobs/junior-reverse-engineering-vulnerability-research-engineer-eecb03a41be4?src=github-internships) | Clarity Innovations | Columbus, OH | $102,200–$173,000/yr |  | Nov 2 |
 | [Cyber Security Specialist I](https://cyberjobs.cc/jobs/cyber-security-specialist-i-7232bfa5988b?src=github-internships) | Zachry Group | Stonington, CT +3 more |  |  | Nov 2 |
@@ -131,12 +130,13 @@
 | [Security Operations Analyst (L1/L2)](https://cyberjobs.cc/jobs/security-operations-analyst-l1-l2-d650841de9b8?src=github-internships) | JustMarkets | Remote (Europe) |  |  | Sep 16 |
 | [SOC Analyst - Tier 1](https://cyberjobs.cc/jobs/soc-analyst-tier-1-280ebe7dea3a?src=github-internships) | Methods | London, England, United Kingdom |  |  | Jul 30 |
 
-## Europe (30)
+## Europe (31)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Cyber Incident Management – Associate (m/f/d)](https://cyberjobs.cc/jobs/cyber-incident-management-associate-m-f-d-ed7694ef7adb?src=github-internships) | Baobab Insurance | Berlin, Berlin, Germany |  |  | Dec 30 |
 | [Junior Security Consultant - GRC](https://cyberjobs.cc/jobs/junior-security-consultant-grc-f38ecad3b1c6?src=github-internships) | Inetum | Lisbon, Portugal |  |  | Dec 29 |
-| [Engineering - Privacy Engineering - Associate - Athens](https://cyberjobs.cc/jobs/engineering-privacy-engineering-associate-athens-70ce3cf10923?src=github-internships) | Goldman Sachs | Athens, Attica, Greece |  |  | Dec 24 |
+| [Engineering - Java Software Engineer, Privacy Engineering - Associate - Athens](https://cyberjobs.cc/jobs/engineering-java-software-engineer-privacy-engineering-associate-athens-70ce3cf10923?src=github-internships) | Goldman Sachs | Athens, Attica, Greece |  |  | Dec 24 |
 | [SOC Analyst L1](https://cyberjobs.cc/jobs/soc-analyst-l1-561e1efe82d3?src=github-internships) | ELCA Informatique | Zurich, Switzerland |  |  | Dec 23 |
 | [Identity & Access Management Engineering - Software Engineer - Associate](https://cyberjobs.cc/jobs/identity-access-management-engineering-software-engineer-associate-c185b7b6f0a6?src=github-internships) | Goldman Sachs | Warsaw, Mazowieckie, Poland |  |  | Dec 22 |
 | [Junior/Mid Security Engineer](https://cyberjobs.cc/jobs/junior-mid-security-engineer-e0fb2447f9f8?src=github-internships) | Netcompany | Athens, Greece |  |  | Dec 22 |
