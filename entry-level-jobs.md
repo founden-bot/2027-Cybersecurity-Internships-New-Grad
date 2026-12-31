@@ -1,8 +1,8 @@
 # Junior and associate cybersecurity jobs
 
-141 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 31, 2026. Internships and new grad jobs are on the [first page](README.md).
+140 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 31, 2026. Internships and new grad jobs are on the [first page](README.md).
 
-## United States (98)
+## United States (97)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -12,11 +12,10 @@
 | [Associate Information Security Engineer](https://cyberjobs.cc/jobs/associate-information-security-engineer-770401ff3ce1?src=github-internships) | Mayo Clinic | Rochester, MN, United States | $80,184–$112,257/yr | No visa sponsorship | Dec 28 |
 | [Cyber Analyst I - ISSO](https://cyberjobs.cc/jobs/cyber-analyst-i-isso-b7bae34a8d7a?src=github-internships) | BAE Systems | Broomfield, CO +3 more | $64,926–$110,374/yr | TS/SCI with polygraph, held already | Dec 27 |
 | [IT Security Analyst I](https://cyberjobs.cc/jobs/it-security-analyst-i-4f488f9f296f?src=github-internships) | Sprouts Farmers Market | Phoenix, AZ, United States |  |  | Dec 25 |
+| [Security Operations Center (SOC) Analyst, L1](https://cyberjobs.cc/jobs/security-operations-center-soc-analyst-l1-7d671788b2cf?src=github-internships) | Legato Security | Salt Lake City, Utah, United States |  |  | Dec 24 |
 | [Associate Cybersecurity Analyst - Roy Utah](https://cyberjobs.cc/jobs/associate-cybersecurity-analyst-roy-utah-842659c66df6?src=github-internships) | Northrop Grumman | United States-Utah-Roy | $81,500–$122,000/yr | Top Secret, held already | Dec 24 |
 | [Associate Cyber Simulation and Assessment Engineer (Temporary)](https://cyberjobs.cc/jobs/associate-cyber-simulation-and-assessment-engineer-temporary-6c63b56d6024?src=github-internships) | Carnegie Mellon Software Engineering In… | Pittsburgh, PA |  | Clearance, eligible to obtain | Dec 23 |
 | [Associate Cyber Simulation and Assessment Engineer (Temporary)](https://cyberjobs.cc/jobs/associate-cyber-simulation-and-assessment-engineer-temporary-19aa906c2bff?src=github-internships) | Carnegie Mellon University | Pittsburgh, PA |  | Clearance, eligible to obtain | Dec 23 |
-| [Junior Cyber Security Engineer](https://cyberjobs.cc/jobs/junior-cyber-security-engineer-d012a4d12fa5?src=github-internships) | CACI | Colorado Springs, CO, US | $53,100–$106,300/yr | Secret, held already | Dec 22 |
-| [Information Security Analyst I or II - Ames National Laboratory](https://cyberjobs.cc/jobs/information-security-analyst-i-or-ii-ames-national-laboratory-20a8851ef872?src=github-internships) | Iowa State University | Ames, IA |  | No visa sponsorship | Dec 22 |
 | [Cyber Defense- Disaster Recovery - Operational Resilience- Experienced Associate](https://cyberjobs.cc/jobs/cyber-defense-disaster-recovery-operational-resilience-experienced-associate-f502d78ca4bf?src=github-internships) | PwC | NY-New York; FL-Tampa; IL-Chicago; DC-Washington; TX-Dallas… | $63,000–$140,000/yr |  | Dec 22 |
 | [Oracle Application Security & Controls - Experienced Associate](https://cyberjobs.cc/jobs/oracle-application-security-controls-experienced-associate-d11d4d2f24a7?src=github-internships) | PwC | GA-Atlanta; FL-Tampa; NC-Charlotte; TX-Austin; IL-Chicago;… | $63,000–$140,000/yr |  | Dec 22 |
 | [Junior DevSecOps Engineer (TS/SCI)](https://cyberjobs.cc/jobs/junior-devsecops-engineer-ts-sci-94ffc6285a36?src=github-internships) | Vantor | Herndon, VA | $115,000–$155,000/yr | TS/SCI with polygraph, held already | Dec 22 |
@@ -86,6 +85,7 @@
 | [Cybersecurity Systems Analyst (Associate)](https://cyberjobs.cc/jobs/cybersecurity-systems-analyst-associate-45e23fad5f2d?src=github-internships) | Amentum | MacDill AFB, FL, US |  | TS/SCI, held already | Nov 3 |
 | [HTM Associate Information Security Engineer](https://cyberjobs.cc/jobs/htm-associate-information-security-engineer-b222a2173c60?src=github-internships) | Mayo Clinic | Eau Claire, WI, United States | $80,184–$112,257/yr |  | Nov 3 |
 | [Junior Reverse Engineering/Vulnerability Research Engineer](https://cyberjobs.cc/jobs/junior-reverse-engineering-vulnerability-research-engineer-eecb03a41be4?src=github-internships) | Clarity Innovations | Columbus, OH | $102,200–$173,000/yr |  | Nov 2 |
+| [Cyber Security Specialist I](https://cyberjobs.cc/jobs/cyber-security-specialist-i-7232bfa5988b?src=github-internships) | Zachry Group | Stonington, CT +3 more |  |  | Nov 2 |
 | [IAM Operations Analyst I](https://cyberjobs.cc/jobs/iam-operations-analyst-i-1ffd55aafbc0?src=github-internships) | Upbound Group | Plano, TX |  | No visa sponsorship | Oct 30 |
 | [Cybersecurity Analyst, Junior](https://cyberjobs.cc/jobs/cybersecurity-analyst-junior-24d21e5e2ec4?src=github-internships) | Booz Allen Hamilton | Rome, NY | $52,900–$108,000/yr | Secret, eligible to obtain | Oct 28 |
 | [AM Public-Dallas-Associate-Security Engineering](https://cyberjobs.cc/jobs/am-public-dallas-associate-security-engineering-c1c630b380a2?src=github-internships) | Goldman Sachs | Dallas, TX, United States |  |  | Oct 26 |
@@ -102,7 +102,6 @@
 | [Consulting Associate/Cyber Incident Response eDiscovery (Forensic Services practice)](https://cyberjobs.cc/jobs/consulting-associate-cyber-incident-response-ediscovery-forensic-services-a87cbb5b3f9b?src=github-internships) | Charles River Associates | Boston, MA +7 more | $100,000–$126,500/yr | Sponsors visas | Sep 16 |
 | [Junior Information System Security Officer](https://cyberjobs.cc/jobs/junior-information-system-security-officer-30ee23f55823?src=github-internships) | MANTECH via hackajob | Fort Meade, United States |  | TS/SCI, held already | Sep 15 |
 | [FLEX Associate Security Architect](https://cyberjobs.cc/jobs/flex-associate-security-architect-6baf38e9d49d?src=github-internships) | Marriott International | Bethesda, MD, United States | $48.26–$80.28/hr |  | Sep 14 |
-| [Cyber Security Specialist I](https://cyberjobs.cc/jobs/cyber-security-specialist-i-771a215b2760?src=github-internships) | Zachry Group | Stonington, CT +3 more |  |  | Sep 9 |
 | [Junior Cyber Security Analyst (R-00168)](https://cyberjobs.cc/jobs/junior-cyber-security-analyst-r-00168-2f7634182a74?src=github-internships) | True Zero Technologies | Fairfax County |  | Clearance | Jun 25 |
 
 ## Canada (5)
