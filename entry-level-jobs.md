@@ -1,6 +1,6 @@
 # Junior and associate cybersecurity jobs
 
-141 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 30, 2026. Internships and new grad jobs are on the [first page](README.md).
+141 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 31, 2026. Internships and new grad jobs are on the [first page](README.md).
 
 ## United States (98)
 

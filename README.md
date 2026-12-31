@@ -1,6 +1,6 @@
 # 2027 Cybersecurity Internships, New Grad and Entry-Level Jobs
 
-331 jobs open to students, new graduates and juniors in the United States, Canada, the United Kingdom, Ireland and Europe. Read from employers' own job boards and hiring platforms, and updated twice a day, last on **December 30, 2026**. A job that closes leaves the list.
+331 jobs open to students, new graduates and juniors in the United States, Canada, the United Kingdom, Ireland and Europe. Read from employers' own job boards and hiring platforms, and updated twice a day, last on **December 31, 2026**. A job that closes leaves the list.
 
 - **[Internships and co-ops](#internships-and-co-ops)**: 143, usually $29 to $60 an hour
 - **[New grad and first jobs](#new-grad-and-first-jobs)**: 37, usually $90.6k–$206k/yr
