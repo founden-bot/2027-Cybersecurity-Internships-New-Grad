@@ -1,10 +1,10 @@
 # Junior and associate cybersecurity jobs
 
-137 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated January 1, 2027. Internships and new grad jobs are on the [first page](README.md).
+136 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated January 1, 2027. Internships and new grad jobs are on the [first page](README.md).
 
 Just graduated? [See graduate roles with application links](README.md#graduate-roles-with-application-links).
 
-## United States (93)
+## United States (92)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -44,7 +44,6 @@ Just graduated? [See graduate roles with application links](README.md#graduate-r
 | [Junior ServiceNow Developer / Systems Administrator – IRM/GRC](https://cyberjobs.cc/jobs/junior-servicenow-developer-systems-administrator-irm-grc-acf572e092af?src=github-internships) | G2IT | United States | $65,000–$75,000/yr | Secret, held already | Dec 12 |
 | [Junior Software Engineer - Cybersecurity R&D](https://cyberjobs.cc/jobs/junior-software-engineer-cybersecurity-r-d-4d5b0ffce9a6?src=github-internships) | CACI | Florham Park, NJ, US | $79,400–$162,700/yr | Top Secret, held already | Dec 11 |
 | [Jr. Information Systems Security Officer (SAP ISSO)](https://cyberjobs.cc/jobs/jr-information-systems-security-officer-sap-isso-992d10bb24e2?src=github-internships) | Collins Aerospace via hackajob | Cedar Rapids, United States | $68,900–$131,100/yr | Secret, held already | Dec 11 |
-| [Associate Analyst Security Intelligence](https://cyberjobs.cc/jobs/associate-analyst-security-intelligence-4f40ae12223a?src=github-internships) | Sphere Entertainment Group | Las Vegas, NV | $70,000–$80,000/yr |  | Dec 11 |
 | [DevSecOps Software Engineer, Phantom Works (Associate or Experienced)](https://cyberjobs.cc/jobs/devsecops-software-engineer-phantom-works-associate-or-experienced-60091abb35b5?src=github-internships) | Boeing | USA - Saint Charles, MO; USA - Saint Louis, MO | $91,800–$124,200/yr | Secret, eligible to obtain; No visa sponsorship | Dec 10 |
 | [Junior GRC Analyst](https://cyberjobs.cc/jobs/junior-grc-analyst-319a764e10f8?src=github-internships) | Versana | New York, NY | $80,000–$130,000/yr |  | Dec 9 |
 | [Security Analyst I, Government Compliance](https://cyberjobs.cc/jobs/security-analyst-i-government-compliance-6184edf39f8a?src=github-internships) | Bentley Systems | Remote (Pennsylvania, United States - Remote) |  |  | Dec 8 |

@@ -1,11 +1,11 @@
 # 2027 Cybersecurity Internships, New Grad and Entry-Level Jobs
 
-319 jobs open to students, new graduates and juniors in the United States, Canada, the United Kingdom, Ireland and Europe. Read from employers' own job boards and hiring platforms, and updated twice a day, last on **January 1, 2027**. A job that closes leaves the list.
+312 jobs open to students, new graduates and juniors in the United States, Canada, the United Kingdom, Ireland and Europe. Read from employers' own job boards and hiring platforms, and updated twice a day, last on **January 1, 2027**. A job that closes leaves the list.
 
-- **[Internships and co-ops](#internships-and-co-ops)**: 135, usually $29 to $60 an hour
+- **[Internships and co-ops](#internships-and-co-ops)**: 129, usually $29 to $61 an hour
 - **[New grad and first jobs](#new-grad-and-first-jobs)**: 37, usually $90.6k–$206k/yr
 - **[Work while studying](#work-while-studying)**: 10
-- **[Junior and associate jobs](entry-level-jobs.md)**: 137, on a page of their own
+- **[Junior and associate jobs](entry-level-jobs.md)**: 136, on a page of their own
 
 Each job opens on [CyberJobs.cc](https://cyberjobs.cc/?src=github-internships) with its requirements and any pay the employer lists. Some listings offer a fit check only. The [weekly cybersecurity email](https://cyberjobs.cc/alerts?src=github-internships) covers all experience levels.
 
@@ -27,16 +27,15 @@ Some of the links are from our partners. We might earn a commission if you click
 
 ## Internships and co-ops
 
-### United States (108)
+### United States (102)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [2027 Information Security Operations Center Analyst Technical Intern (May and August hire…](https://cyberjobs.cc/jobs/2027-information-security-operations-center-analyst-technical-intern-may-and-80a4548338b4?src=github-internships) | The Church of Jesus Christ of Latter-da… | Riverton, UT, United States |  |  | Jan 1 |
 | [Information Security Launch Intern (Summer 2027)](https://cyberjobs.cc/jobs/information-security-launch-intern-summer-2027-0322c10278b0?src=github-internships) | CrowdStrike | USA - Sunnyvale, CA | $28–$35/hr |  | Dec 29 |
-| [AI Security & Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027)](https://cyberjobs.cc/jobs/ai-security-cybersecurity-technology-intern-full-time-internship-jan-june-2027-36c7c91fc6e4?src=github-internships) | State Street | Austin, Texas; BOSTON; Quincy, Massachusetts | $41,600–$65,000/yr |  | Dec 29 |
 | [Cyber Security Software Developer Internship](https://cyberjobs.cc/jobs/cyber-security-software-developer-internship-2176a204a8a5?src=github-internships) | BAE Systems | Falls Church, VA, United States | $57,200–$79,537/yr |  | Dec 27 |
 | [Enterprise - Cybersecurity Program - Intern](https://cyberjobs.cc/jobs/enterprise-cybersecurity-program-intern-547ee25d7b7c?src=github-internships) | Fannie Mae | Reston, VA | $41.50/hr | No visa sponsorship | Dec 24 |
 | [Cybersecurity Intern](https://cyberjobs.cc/jobs/cybersecurity-intern-7007f0552af1?src=github-internships) | Advance Auto Parts | Raleigh, NC |  |  | Dec 23 |
-| [Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027)](https://cyberjobs.cc/jobs/cyber-security-operations-center-analyst-full-time-internship-jan-june-2027-53695424f6d9?src=github-internships) | State Street | Quincy, Massachusetts | $41,600–$65,000/yr |  | Dec 23 |
 | [Global Security Software Engineer ASPIRE Undergraduate Intern](https://cyberjobs.cc/jobs/global-security-software-engineer-aspire-undergraduate-intern-590e6381f247?src=github-internships) | Savannah River National Laboratory | Aiken, SC, United States |  |  | Dec 22 |
 | [MCU Software Security Summer Intern](https://cyberjobs.cc/jobs/mcu-software-security-summer-intern-a62c90e1c02a?src=github-internships) | Ambiq Micro | Austin, Texas, United States |  |  | Dec 18 |
 | [Application Security Intern](https://cyberjobs.cc/jobs/application-security-intern-e145a79630d4?src=github-internships) | Braze | New York City | $60/hr |  | Dec 18 |
@@ -62,7 +61,6 @@ Some of the links are from our partners. We might earn a commission if you click
 | [Cybersecurity Intern - Security Consulting](https://cyberjobs.cc/jobs/cybersecurity-intern-security-consulting-ed8c976f7811?src=github-internships) | ProArch | Remote (Atlanta, Georgia +3 more) |  |  | Dec 4 |
 | [Enterprise Cybersecurity Execution Intern](https://cyberjobs.cc/jobs/enterprise-cybersecurity-execution-intern-c3e4103f58cf?src=github-internships) | Booz Allen Hamilton | McLean, VA | $53,000–$108,000/yr |  | Dec 2 |
 | [Cyber Security - 2027 Summer Internship (Chicago Hybrid)](https://cyberjobs.cc/jobs/cyber-security-2027-summer-internship-chicago-hybrid-56a09940a548?src=github-internships) | Motorola Solutions | Chicago, IL; Schaumburg, IL |  | No visa sponsorship | Dec 2 |
-| [Enterprise Security Intern (Summer 2027)](https://cyberjobs.cc/jobs/enterprise-security-intern-summer-2027-e4d56c4e648a?src=github-internships) | Robinhood | Menlo Park, CA | $45/hr |  | Dec 1 |
 | [Graduate Student Intern (Winter / Spring) - SI/ML for Cybersecurity](https://cyberjobs.cc/jobs/graduate-student-intern-winter-spring-si-ml-for-cybersecurity-f751b61308c3?src=github-internships) | National Laboratory of the Rockies | Remote (Golden, CO; Remote Site) | $51,200–$81,900/yr |  | Nov 30 |
 | [Undergraduate / Graduate (Spring / Summer) Intern - Cyber Security Research – 5G](https://cyberjobs.cc/jobs/undergraduate-graduate-spring-summer-intern-cyber-security-research-5g-94b5fab1ce12?src=github-internships) | National Laboratory of the Rockies | Golden, CO | $57,900–$95,500/yr |  | Nov 30 |
 | [Corporate Audit Services (IT Audit) Summer Intern 2027](https://cyberjobs.cc/jobs/corporate-audit-services-it-audit-summer-intern-2027-70dde49817a0?src=github-internships) | BNSF | Fort Worth, TX, United States | $4,500 |  | Nov 26 |
@@ -121,14 +119,10 @@ Some of the links are from our partners. We might earn a commission if you click
 | [Cyber Security Research Intern - Summer 2027](https://cyberjobs.cc/jobs/cyber-security-research-intern-summer-2027-aae44ffa305c?src=github-internships) | Idaho National Laboratory | Idaho Falls, ID, United States | $26.94–$32.41/hr | No visa sponsorship | Sep 22 |
 | [Security Engineering Intern](https://cyberjobs.cc/jobs/security-engineering-intern-3522d88c44fb?src=github-internships) | Tanium | Durham, NC (Hybrid) | $55/hr |  | Sep 22 |
 | [Security (Product, Systems, Cyber) Engineering Internship - Summer 2027](https://cyberjobs.cc/jobs/security-product-systems-cyber-engineering-internship-summer-2027-240e7cc838f4?src=github-internships) | Qualcomm | San Diego, CA, United States | $17–$98 |  | Sep 18 |
-| [Security Risk Management Intern (Summer 2027)](https://cyberjobs.cc/jobs/security-risk-management-intern-summer-2027-3056ffe28f75?src=github-internships) | Robinhood | Menlo Park, CA | $42/hr |  | Sep 16 |
 | [Summer 2027: Software Engineering Intern - Cybersecurity](https://cyberjobs.cc/jobs/summer-2027-software-engineering-intern-cybersecurity-026882dbd9db?src=github-internships) | Intuit | Mountain View, CA, United States | $35.50–$81.92/hr |  | Sep 12 |
 | [College to Corporate IT Internship - Risk & Security - Analyst (NC)](https://cyberjobs.cc/jobs/college-to-corporate-it-internship-risk-security-analyst-nc-02b66c21c340?src=github-internships) | Vanguard | Charlotte, NC |  | No visa sponsorship | Sep 11 |
 | [IT Security Intern](https://cyberjobs.cc/jobs/it-security-intern-10f5ba51e133?src=github-internships) | Danaher | Coralville, Iowa, United States | $30/hr |  | Sep 10 |
 | [Security Research Intern (2027 Masters/PhD)](https://cyberjobs.cc/jobs/security-research-intern-2027-masters-phd-f65852732dde?src=github-internships) | Cylake | Sunnyvale |  |  | Sep 9 |
-| [Summer Associate Internship (Identity & Access Management)](https://cyberjobs.cc/jobs/summer-associate-internship-identity-access-management-6ed27352d94e?src=github-internships) | Navy Federal Credit Union | Vienna, VA +3 more | $26.44–$46.88/hr |  | Sep 9 |
-| [Summer Associate Internship (Technical Risk Analyst - Security Regulatory Compliance)](https://cyberjobs.cc/jobs/summer-associate-internship-technical-risk-analyst-security-regulatory-34e846cfd43c?src=github-internships) | Navy Federal Credit Union | Vienna, VA +5 more | $26.44–$46.88/hr |  | Sep 9 |
-| [Summer Associate Internship (Technical Risk Analyst - Security)](https://cyberjobs.cc/jobs/summer-associate-internship-technical-risk-analyst-security-e105be2a89fe?src=github-internships) | Navy Federal Credit Union | Vienna, VA +5 more |  |  | Sep 9 |
 | [Cyber Security Specialist I - Intern](https://cyberjobs.cc/jobs/cyber-security-specialist-i-intern-cc3a8a335d4e?src=github-internships) | Zachry Group | Stonington, CT +3 more |  |  | Sep 9 |
 | [IT Security Engineer Internship - Summer 2027](https://cyberjobs.cc/jobs/it-security-engineer-internship-summer-2027-d93d7a8cc879?src=github-internships) | Auto-Owners Insurance | Lansing, MI |  | No visa sponsorship | Sep 8 |
 | [Software Product Security Engineer Intern](https://cyberjobs.cc/jobs/software-product-security-engineer-intern-450cb234ec50?src=github-internships) | HP | Spring, Texas, United States of America | $35–$40/hr | No visa sponsorship | Sep 7 |
