@@ -1,8 +1,10 @@
 # Junior and associate cybersecurity jobs
 
-140 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated December 31, 2026. Internships and new grad jobs are on the [first page](README.md).
+137 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated January 1, 2027. Internships and new grad jobs are on the [first page](README.md).
 
-## United States (96)
+Just graduated? [See graduate roles with application links](README.md#graduate-roles-with-application-links).
+
+## United States (93)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -22,7 +24,6 @@
 | [Security Engineer I, CLS Application Security](https://cyberjobs.cc/jobs/security-engineer-i-cls-application-security-1e2594121bd1?src=github-internships) | Amazon | Irvine, CA, United States | $136,000–$184,000/yr |  | Dec 21 |
 | [Cybersecurity - Information Systems Security Officer (ISSO) / Security Operations Center…](https://cyberjobs.cc/jobs/cybersecurity-information-systems-security-officer-isso-security-operations-6aec79fb5a5c?src=github-internships) | Boeing | USA - Berkeley, MO | $86,700–$117,300/yr | Top Secret, held already; No visa sponsorship | Dec 21 |
 | [DevSecOps Software Engineer, Phantom Works (Associate or Experienced)](https://cyberjobs.cc/jobs/devsecops-software-engineer-phantom-works-associate-or-experienced-739f8b58b7a4?src=github-internships) | Boeing via hackajob | Saint Charles, United States | $91,800–$124,200/yr | Secret, eligible to obtain; No visa sponsorship | Dec 21 |
-| [IT Governance, Risk & Compliance Analyst I](https://cyberjobs.cc/jobs/it-governance-risk-compliance-analyst-i-ce43569801e9?src=github-internships) | Plexus | Neenah, WI, United States | $58,100–$87,100/yr |  | Dec 21 |
 | [Operational Technology Cybersecurity Engineer I](https://cyberjobs.cc/jobs/operational-technology-cybersecurity-engineer-i-a1fcb637cf5c?src=github-internships) | Emerson | Escazú, San José, Costa Rica |  |  | Dec 18 |
 | [Security Analyst I - Data and AI Security](https://cyberjobs.cc/jobs/security-analyst-i-data-and-ai-security-def5ef3a45d1?src=github-internships) | Mortenson | Minneapolis, MN, United States | $79,300–$119,100/yr | No visa sponsorship | Dec 18 |
 | [Security Analyst I - Security Engineering and Architecture](https://cyberjobs.cc/jobs/security-analyst-i-security-engineering-and-architecture-940d4c85cdc9?src=github-internships) | Mortenson | Minneapolis, MN, United States | $79,300–$119,100/yr | No visa sponsorship | Dec 18 |
@@ -68,7 +69,6 @@
 | [Information Security Analyst Tier 1](https://cyberjobs.cc/jobs/information-security-analyst-tier-1-e055f4982f74?src=github-internships) | Kraft & Kennedy | Remote (United States) | $65,000–$70,000/yr |  | Nov 19 |
 | [Security Engineer I, Security Incident Response Team (SIRT)](https://cyberjobs.cc/jobs/security-engineer-i-security-incident-response-team-sirt-1a9aa2f6d88c?src=github-internships) | Amazon | Arlington, VA, United States | $136,000–$184,000/yr |  | Nov 18 |
 | [Security Operations Center (SOC) Analyst I (Night Shift)](https://cyberjobs.cc/jobs/security-operations-center-soc-analyst-i-night-shift-cf3ac7e16e27?src=github-internships) | Motorola Solutions | San Antonio, TX | $80,000–$85,000/yr | Clearance, eligible to obtain; No visa sponsorship | Nov 18 |
-| [Junior Security Engineer](https://cyberjobs.cc/jobs/junior-security-engineer-a661de6affc1?src=github-internships) | Foundant | Remote (Australia, United Kingdom +2 more) |  |  | Nov 17 |
 | [Associate Cybersecurity Analyst](https://cyberjobs.cc/jobs/associate-cybersecurity-analyst-38bea50307f6?src=github-internships) | GM Financial | Arlington, TX, United States |  |  | Nov 17 |
 | [Associate, Threat Intelligence](https://cyberjobs.cc/jobs/associate-threat-intelligence-fa64c17a92c6?src=github-internships) | Kroll | Remote (United States) |  |  | Nov 17 |
 | [Junior Cybersecurity Threat Hunter & Analyst](https://cyberjobs.cc/jobs/junior-cybersecurity-threat-hunter-analyst-37d4ec8e4c39?src=github-internships) | Global Payments | Newton Office, United States | $81,000–$121,400/yr |  | Nov 16 |
@@ -99,21 +99,21 @@
 | [Alert, Detection, and Response Engineer, Associate - Blackstone Cybersecurity](https://cyberjobs.cc/jobs/alert-detection-and-response-engineer-associate-blackstone-cybersecurity-c05004fa7b91?src=github-internships) | Blackstone | Miami | $110,000–$170,000/yr |  | Sep 25 |
 | [Associate/Cyber Incident Response eDiscovery (Forensic Services practice)](https://cyberjobs.cc/jobs/associate-cyber-incident-response-ediscovery-forensic-services-practice-bf8a9df42232?src=github-internships) | Charles River Associates | Boston, MA +7 more | $92,500–$100,000/yr | Sponsors visas | Sep 16 |
 | [Consulting Associate/Cyber Incident Response eDiscovery (Forensic Services practice)](https://cyberjobs.cc/jobs/consulting-associate-cyber-incident-response-ediscovery-forensic-services-a87cbb5b3f9b?src=github-internships) | Charles River Associates | Boston, MA +7 more | $100,000–$126,500/yr | Sponsors visas | Sep 16 |
-| [Junior Information System Security Officer](https://cyberjobs.cc/jobs/junior-information-system-security-officer-30ee23f55823?src=github-internships) | MANTECH via hackajob | Fort Meade, United States |  | TS/SCI, held already | Sep 15 |
 | [FLEX Associate Security Architect](https://cyberjobs.cc/jobs/flex-associate-security-architect-6baf38e9d49d?src=github-internships) | Marriott International | Bethesda, MD, United States | $48.26–$80.28/hr |  | Sep 14 |
 | [Junior Cyber Security Analyst (R-00168)](https://cyberjobs.cc/jobs/junior-cyber-security-analyst-r-00168-2f7634182a74?src=github-internships) | True Zero Technologies | Fairfax County |  | Clearance | Jun 25 |
 
-## Canada (5)
+## Canada (6)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [AI Security Associate Architect](https://cyberjobs.cc/jobs/ai-security-associate-architect-8ba9cd6c663d?src=github-internships) | Thomson Reuters | Canada, Toronto, Ontario | CAD 140,000–175,000/yr |  | Dec 23 |
+| [Associate Security Engineer](https://cyberjobs.cc/jobs/associate-security-engineer-901166354e9a?src=github-internships) | Top Hat | Remote (Canada) |  |  | Dec 22 |
 | [Canada Research Chair (Tier 1 or Tier 2) in Cybersecurity (Engineering)](https://cyberjobs.cc/jobs/canada-research-chair-tier-1-or-tier-2-in-cybersecurity-engineering-587d2893690d?src=github-internships) | University of Alberta | Edmonton, AB, Canada |  |  | Dec 18 |
 | [Associate Security Engineer - IT](https://cyberjobs.cc/jobs/associate-security-engineer-it-e7023a4fa3fd?src=github-internships) | Asymmetric Research | Remote (AMER) |  |  | Nov 24 |
 | [Junior Cybersecurity Specialist, Incident Response (Contract)](https://cyberjobs.cc/jobs/junior-cybersecurity-specialist-incident-response-contract-e176d2ab4ee0?src=github-internships) | Questrade | Toronto, Ontario, Canada | CAD 75,000–80,000/yr |  | Nov 22 |
 | [Future Opportunity - SOC Analyst, Junior](https://cyberjobs.cc/jobs/future-opportunity-soc-analyst-junior-a1826e010ec0?src=github-internships) | Long View Systems | Calgary, Edmonton | CAD 52,900–69,431/yr |  | Nov 19 |
 
-## United Kingdom and Ireland (12)
+## United Kingdom and Ireland (11)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -125,12 +125,11 @@
 | [Junior Security Architect](https://cyberjobs.cc/jobs/junior-security-architect-a0284c2942eb?src=github-internships) | Kroll | Remote (United Kingdom) |  |  | Dec 2 |
 | [Junior Data Protection Analyst](https://cyberjobs.cc/jobs/junior-data-protection-analyst-49af63f49e1c?src=github-internships) | Kroo Bank | Manchester, England, United Kingdom |  |  | Nov 30 |
 | [Junior Security Analyst (two days on-site in Basingstoke)](https://cyberjobs.cc/jobs/junior-security-analyst-two-days-on-site-in-basingstoke-2e6b68df18f5?src=github-internships) | InfoSum | United Kingdom |  |  | Nov 24 |
-| [Junior Security Engineer](https://cyberjobs.cc/jobs/junior-security-engineer-a661de6affc1?src=github-internships) | Foundant | Remote (Australia, United Kingdom +2 more) |  |  | Nov 17 |
 | [Associate Security Engineer - AI Agent Development (Cybersecurity & Technology Controls)](https://cyberjobs.cc/jobs/associate-security-engineer-ai-agent-development-cybersecurity-technology-e1624a6c01ed?src=github-internships) | JPMorganChase via hackajob | Dublin, Ireland |  |  | Nov 13 |
 | [Security Operations Analyst (L1/L2)](https://cyberjobs.cc/jobs/security-operations-analyst-l1-l2-d650841de9b8?src=github-internships) | JustMarkets | Remote (Europe) |  |  | Sep 16 |
 | [SOC Analyst - Tier 1](https://cyberjobs.cc/jobs/soc-analyst-tier-1-280ebe7dea3a?src=github-internships) | Methods | London, England, United Kingdom |  |  | Jul 30 |
 
-## Europe (31)
+## Europe (30)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -163,5 +162,4 @@
 | [SOC Analyst L1/L2](https://cyberjobs.cc/jobs/soc-analyst-l1-l2-eb289c0b049f?src=github-internships) | Alongside | Porto, Porto District, Portugal |  |  | Oct 7 |
 | [Associate Security Engineer](https://cyberjobs.cc/jobs/associate-security-engineer-7704d5af1066?src=github-internships) | KAYAK | Berlin Office |  |  | Oct 2 |
 | [Security Operations Analyst (L1/L2)](https://cyberjobs.cc/jobs/security-operations-analyst-l1-l2-d650841de9b8?src=github-internships) | JustMarkets | Remote (Europe) |  |  | Sep 16 |
-| [Associate Security Consultant](https://cyberjobs.cc/jobs/associate-security-consultant-02c43742d1fc?src=github-internships) | IOActive | Madrid, Spain |  |  | Jul 21 |
 | [Trainee IT Consultant IT-Security (m/w/d)](https://cyberjobs.cc/jobs/trainee-it-consultant-it-security-m-w-d-6bf9d6c80200?src=github-internships) | mindsquare | Remote |  |  | Feb 18 |
