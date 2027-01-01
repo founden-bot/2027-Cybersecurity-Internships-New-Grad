@@ -1,21 +1,33 @@
 # 2027 Cybersecurity Internships, New Grad and Entry-Level Jobs
 
-323 jobs open to students, new graduates and juniors in the United States, Canada, the United Kingdom, Ireland and Europe. Read from employers' own job boards and hiring platforms, and updated twice a day, last on **December 31, 2026**. A job that closes leaves the list.
+319 jobs open to students, new graduates and juniors in the United States, Canada, the United Kingdom, Ireland and Europe. Read from employers' own job boards and hiring platforms, and updated twice a day, last on **January 1, 2027**. A job that closes leaves the list.
 
-- **[Internships and co-ops](#internships-and-co-ops)**: 136, usually $29 to $60 an hour
+- **[Internships and co-ops](#internships-and-co-ops)**: 135, usually $29 to $60 an hour
 - **[New grad and first jobs](#new-grad-and-first-jobs)**: 37, usually $90.6k–$206k/yr
-- **[Paid by the hour, beside your studies](#paid-by-the-hour-beside-your-studies)**: 10
-- **[Junior and associate jobs](entry-level-jobs.md)**: 140, on a page of their own
+- **[Work while studying](#work-while-studying)**: 10
+- **[Junior and associate jobs](entry-level-jobs.md)**: 137, on a page of their own
 
-Each link opens the job on [CyberJobs.cc](https://cyberjobs.cc/?src=github-internships) with its full posting, pay and what it asks for. Watch this repository to hear of new ones, or get them [by email once a week](https://cyberjobs.cc/alerts?src=github-internships).
+Each job opens on [CyberJobs.cc](https://cyberjobs.cc/?src=github-internships) with its requirements and any pay the employer lists. Some listings offer a fit check only. The [weekly cybersecurity email](https://cyberjobs.cc/alerts?src=github-internships) covers all experience levels.
 
 Follow one list worldwide by RSS. [Internships and co-ops](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-internships&student=internship) · [First jobs for graduates](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-internships&student=first-job) · [Work while studying](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-internships&student=beside-study)
+
+## Graduate roles with application links
+
+**[Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-28e971c90131?utm_source=github-internships&utm_medium=repository&utm_campaign=graduate-applications&utm_content=28e971c901314c3195b8ebe5a5fe15c7&src=github-internships) at Turing** · Remote in 99 countries · Contract · Full-time availability required
+
+> We are looking for Cybersecurity Analysts to support a leading AI lab. You will label and investigate cybersecurity data used to train and evaluate AI models.
+>
+> This role suits recent graduates of strong security programs and early-career practitioners who learn quickly.
+>
+> A bachelor's or master's degree in cybersecurity, computer science, information security or a related field.
+
+Some of the links are from our partners. We might earn a commission if you click one.
 
 **Clearance or visa** is what the posting itself says. Empty means it says nothing, so ask.
 
 ## Internships and co-ops
 
-### United States (110)
+### United States (108)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -49,7 +61,6 @@ Follow one list worldwide by RSS. [Internships and co-ops](https://cyberjobs.cc/
 | [Cyber Effects Engineering Intern (Summer 2027)](https://cyberjobs.cc/jobs/cyber-effects-engineering-intern-summer-2027-a5947eae49bd?src=github-internships) | Draper | Cambridge, MA | $20–$45 |  | Dec 4 |
 | [Cybersecurity Intern - Security Consulting](https://cyberjobs.cc/jobs/cybersecurity-intern-security-consulting-ed8c976f7811?src=github-internships) | ProArch | Remote (Atlanta, Georgia +3 more) |  |  | Dec 4 |
 | [Enterprise Cybersecurity Execution Intern](https://cyberjobs.cc/jobs/enterprise-cybersecurity-execution-intern-c3e4103f58cf?src=github-internships) | Booz Allen Hamilton | McLean, VA | $53,000–$108,000/yr |  | Dec 2 |
-| [Cybersecurity Intern](https://cyberjobs.cc/jobs/cybersecurity-intern-ec45f4db5476?src=github-internships) | Ericsson | Plano, TX, United States |  | No visa sponsorship | Dec 2 |
 | [Cyber Security - 2027 Summer Internship (Chicago Hybrid)](https://cyberjobs.cc/jobs/cyber-security-2027-summer-internship-chicago-hybrid-56a09940a548?src=github-internships) | Motorola Solutions | Chicago, IL; Schaumburg, IL |  | No visa sponsorship | Dec 2 |
 | [Enterprise Security Intern (Summer 2027)](https://cyberjobs.cc/jobs/enterprise-security-intern-summer-2027-e4d56c4e648a?src=github-internships) | Robinhood | Menlo Park, CA | $45/hr |  | Dec 1 |
 | [Graduate Student Intern (Winter / Spring) - SI/ML for Cybersecurity](https://cyberjobs.cc/jobs/graduate-student-intern-winter-spring-si-ml-for-cybersecurity-f751b61308c3?src=github-internships) | National Laboratory of the Rockies | Remote (Golden, CO; Remote Site) | $51,200–$81,900/yr |  | Nov 30 |
@@ -83,7 +94,6 @@ Follow one list worldwide by RSS. [Internships and co-ops](https://cyberjobs.cc/
 | [Cyber Range Development Intern](https://cyberjobs.cc/jobs/cyber-range-development-intern-f079a8e2c36e?src=github-internships) | Carnegie Mellon University | Pittsburgh, PA |  | No visa sponsorship | Oct 30 |
 | [PhD Intern, Security Engineer (2027)](https://cyberjobs.cc/jobs/phd-intern-security-engineer-2027-4b4c9da77259?src=github-internships) | Figma | San Francisco, CA • New York, NY | $74/hr |  | Oct 29 |
 | [Intern - Software Engineer, Platform Security (NTD)](https://cyberjobs.cc/jobs/intern-software-engineer-platform-security-ntd-76f3d3ebfade?src=github-internships) | Nintendo | Redmond, WA | $45/hr | No visa sponsorship | Oct 28 |
-| [Summer 2027 Cyber Risk Management Analyst Undergraduate Intern](https://cyberjobs.cc/jobs/summer-2027-cyber-risk-management-analyst-undergraduate-intern-1a5386654d21?src=github-internships) | Highmark Health | Camp Hill PA, 17011 +2 more |  | No visa sponsorship | Oct 26 |
 | [Intern/Co-op - Cyber Security (Spring & Summer 2027)](https://cyberjobs.cc/jobs/intern-co-op-cyber-security-spring-summer-2027-a353348d9719?src=github-internships) | Langan Engineering & Environmental Serv… | Parsippany, NJ | $25–$32/hr |  | Oct 22 |
 | [Spring 2027 Cyber Intelligence Analyst Internship](https://cyberjobs.cc/jobs/spring-2027-cyber-intelligence-analyst-internship-e7ef254a4e67?src=github-internships) | NCFTA | Pittsburgh, Pennsylvania |  | Clearance, eligible to obtain | Oct 22 |
 | [Early Careers - Governance, Risk & Compliance (GRC) Intern](https://cyberjobs.cc/jobs/early-careers-governance-risk-compliance-grc-intern-bc2779d36161?src=github-internships) | Health Care Service Corporation | IL - Chicago | $19.13–$34.17 | No visa sponsorship | Oct 20 |
@@ -145,10 +155,11 @@ Follow one list worldwide by RSS. [Internships and co-ops](https://cyberjobs.cc/
 | [Product Security Degree Apprentice](https://cyberjobs.cc/jobs/product-security-degree-apprentice-35ee79af30ae?src=github-internships) | Leonardo via hackajob | Basildon, United Kingdom |  | Clearance, eligible to obtain | Nov 3 |
 | [2027 Internship – Security Engineer](https://cyberjobs.cc/jobs/2027-internship-security-engineer-cc2122ad0446?src=github-internships) | Qube Research & Technologies | London, Paris |  |  | Sep 8 |
 
-### Europe (22)
+### Europe (23)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Cybersecurity Intern – Software Supply Chain & Security Automation - Stagiaire en cybersé…](https://cyberjobs.cc/jobs/cybersecurity-intern-software-supply-chain-security-automation-stagiaire-en-4c4e16936910?src=github-internships) | GE HealthCare | Buc, France |  |  | Dec 31 |
 | [Stage Ingénieur DEVSECOPS auto test de patch Cybersécurité](https://cyberjobs.cc/jobs/stage-ingenieur-devsecops-auto-test-de-patch-cybersecurite-80c4587b0cb0?src=github-internships) | Hitachi | Vélizy-Villacoublay, France |  |  | Dec 21 |
 | [Stagiaire Cybersécurité - Algorithmes Post-Quantiques H/F](https://cyberjobs.cc/jobs/stagiaire-cybersecurite-algorithmes-post-quantiques-h-f-ed05f03d7ab1?src=github-internships) | Hitachi | Brétigny-Sur-Orge, France |  |  | Dec 21 |
 | [Praktikum im Bereich Cyber Defense (m/w/d)](https://cyberjobs.cc/jobs/praktikum-im-bereich-cyber-defense-m-w-d-176b8b85a1be?src=github-internships) | Deutsche Telekom | Vienna, Vienna, Austria |  |  | Dec 18 |
@@ -190,7 +201,7 @@ Follow one list worldwide by RSS. [Internships and co-ops](https://cyberjobs.cc/
 | [Research Scientist, AI and Systems Security - PhD New College Grad 2026](https://cyberjobs.cc/jobs/research-scientist-ai-and-systems-security-phd-new-college-grad-2026-219bd1567db4?src=github-internships) | NVIDIA | US, MA +3 more | $165,000–$312,000/yr |  | Nov 25 |
 | [Associate Security Engineer](https://cyberjobs.cc/jobs/associate-security-engineer-dec5af8874a4?src=github-internships) | Koddi | Fort Worth, Texas |  |  | Nov 23 |
 | [Postdoctoral Researcher - Privacy-Preserving Federated Learning and SI Security](https://cyberjobs.cc/jobs/postdoctoral-researcher-privacy-preserving-federated-learning-and-si-security-a532f150ff23?src=github-internships) | National Laboratory of the Rockies | Remote (Golden, CO; Remote Site) | $76,600–$126,400/yr |  | Nov 23 |
-| [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-28e971c90131?src=github-internships) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 20 |
+| [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-28e971c90131?utm_source=github-internships&utm_medium=repository&utm_campaign=graduate-applications&utm_content=28e971c901314c3195b8ebe5a5fe15c7&src=github-internships) | Turing | Remote in 99 countries |  |  | Nov 20 |
 | [Mission Security Engineer](https://cyberjobs.cc/jobs/mission-security-engineer-69ced30fc671?src=github-internships) | Apex | Los Angeles | $162,000–$198,000/yr | TS/SCI, held already | Nov 11 |
 | [Career Foundation Program Associate - IT Infrastructure & Cybersecurity](https://cyberjobs.cc/jobs/career-foundation-program-associate-it-infrastructure-cybersecurity-bbd913cd18b7?src=github-internships) | Smithfield Foods | Smithfield, VA | $21.63–$31.25/hr |  | Oct 30 |
 | [Software Engineer - Product Platform Security](https://cyberjobs.cc/jobs/software-engineer-product-platform-security-5ec64355b955?src=github-internships) | Rubrik | Palo Alto, CA | $131,400–$197,200/yr |  | Oct 6 |
@@ -205,7 +216,7 @@ Follow one list worldwide by RSS. [Internships and co-ops](https://cyberjobs.cc/
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-28e971c90131?src=github-internships) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 20 |
+| [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-28e971c90131?utm_source=github-internships&utm_medium=repository&utm_campaign=graduate-applications&utm_content=28e971c901314c3195b8ebe5a5fe15c7&src=github-internships) | Turing | Remote in 99 countries |  |  | Nov 20 |
 
 ### United Kingdom and Ireland (8)
 
@@ -229,14 +240,14 @@ Follow one list worldwide by RSS. [Internships and co-ops](https://cyberjobs.cc/
 | [Ingénieur développement Cybersécurité – (H/F)](https://cyberjobs.cc/jobs/ingenieur-developpement-cybersecurite-h-f-3e19d84ca5ac?src=github-internships) | Hitachi | Vélizy-Villacoublay, France |  |  | Dec 18 |
 | [Graduate 2027 - Cybersecurity](https://cyberjobs.cc/jobs/graduate-2027-cybersecurity-457b0c12e89f?src=github-internships) | Accenture | Oslo |  |  | Dec 16 |
 | [Data Protection Specialist (Eastern Europe)](https://cyberjobs.cc/jobs/data-protection-specialist-eastern-europe-8d70021cd8df?src=github-internships) | GE HealthCare | Warsaw |  |  | Dec 3 |
-| [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-28e971c90131?src=github-internships) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 20 |
+| [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-28e971c90131?utm_source=github-internships&utm_medium=repository&utm_campaign=graduate-applications&utm_content=28e971c901314c3195b8ebe5a5fe15c7&src=github-internships) | Turing | Remote in 99 countries |  |  | Nov 20 |
 | [Digital Identity Engineer](https://cyberjobs.cc/jobs/digital-identity-engineer-2b89e3ac41d3?src=github-internships) | DXC Technology | BGR - SOFIA, Bulgaria |  |  | Nov 11 |
 | [Junior Security Analyst](https://cyberjobs.cc/jobs/junior-security-analyst-d0b0c2e055ed?src=github-internships) | DXC Technology | BGR - SOFIA, Bulgaria |  |  | Oct 23 |
 | [Junior GRC Consultant](https://cyberjobs.cc/jobs/junior-grc-consultant-2bca004075f3?src=github-internships) | Integrity360 | Brussels, Auderghem |  |  | Sep 4 |
 
-## Paid by the hour, beside your studies
+## Work while studying
 
-Work whose posting takes people still enrolled: student jobs at an employer, and remote projects such as testing AI models for security flaws or solving security tasks.
+These roles accept enrolled students. Check which degree you need to be working toward and whether the hours fit your class schedule.
 
 ### United States (4)
 
