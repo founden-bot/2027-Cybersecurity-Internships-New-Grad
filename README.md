@@ -1,11 +1,11 @@
 # 2027 Cybersecurity Internships, New Grad and Entry-Level Jobs
 
-312 jobs open to students, new graduates and juniors in the United States, Canada, the United Kingdom, Ireland and Europe. Read from employers' own job boards and hiring platforms, and updated twice a day, last on **January 1, 2027**. A job that closes leaves the list.
+309 jobs open to students, new graduates and juniors in the United States, Canada, the United Kingdom, Ireland and Europe. Read from employers' own job boards and hiring platforms, and updated twice a day, last on **January 2, 2027**. A job that closes leaves the list.
 
-- **[Internships and co-ops](#internships-and-co-ops)**: 129, usually $29 to $61 an hour
+- **[Internships and co-ops](#internships-and-co-ops)**: 128, usually $29 to $61 an hour
 - **[New grad and first jobs](#new-grad-and-first-jobs)**: 37, usually $90.6k–$206k/yr
 - **[Work while studying](#work-while-studying)**: 10
-- **[Junior and associate jobs](entry-level-jobs.md)**: 136, on a page of their own
+- **[Junior and associate jobs](entry-level-jobs.md)**: 134, on a page of their own
 
 Each job opens on [CyberJobs.cc](https://cyberjobs.cc/?src=github-internships) with its requirements and any pay the employer lists. Some listings offer a fit check only. The [weekly cybersecurity email](https://cyberjobs.cc/alerts?src=github-internships) covers all experience levels.
 
@@ -27,7 +27,7 @@ Some of the links are from our partners. We might earn a commission if you click
 
 ## Internships and co-ops
 
-### United States (102)
+### United States (101)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -59,7 +59,6 @@ Some of the links are from our partners. We might earn a commission if you click
 | [Information Security Analyst Intern (Summer 2027)](https://cyberjobs.cc/jobs/information-security-analyst-intern-summer-2027-5c82b95938b7?src=github-internships) | Heartflow | San Francisco, California | $45–$60/hr |  | Dec 7 |
 | [Cyber Effects Engineering Intern (Summer 2027)](https://cyberjobs.cc/jobs/cyber-effects-engineering-intern-summer-2027-a5947eae49bd?src=github-internships) | Draper | Cambridge, MA | $20–$45 |  | Dec 4 |
 | [Cybersecurity Intern - Security Consulting](https://cyberjobs.cc/jobs/cybersecurity-intern-security-consulting-ed8c976f7811?src=github-internships) | ProArch | Remote (Atlanta, Georgia +3 more) |  |  | Dec 4 |
-| [Enterprise Cybersecurity Execution Intern](https://cyberjobs.cc/jobs/enterprise-cybersecurity-execution-intern-c3e4103f58cf?src=github-internships) | Booz Allen Hamilton | McLean, VA | $53,000–$108,000/yr |  | Dec 2 |
 | [Cyber Security - 2027 Summer Internship (Chicago Hybrid)](https://cyberjobs.cc/jobs/cyber-security-2027-summer-internship-chicago-hybrid-56a09940a548?src=github-internships) | Motorola Solutions | Chicago, IL; Schaumburg, IL |  | No visa sponsorship | Dec 2 |
 | [Graduate Student Intern (Winter / Spring) - SI/ML for Cybersecurity](https://cyberjobs.cc/jobs/graduate-student-intern-winter-spring-si-ml-for-cybersecurity-f751b61308c3?src=github-internships) | National Laboratory of the Rockies | Remote (Golden, CO; Remote Site) | $51,200–$81,900/yr |  | Nov 30 |
 | [Undergraduate / Graduate (Spring / Summer) Intern - Cyber Security Research – 5G](https://cyberjobs.cc/jobs/undergraduate-graduate-spring-summer-intern-cyber-security-research-5g-94b5fab1ce12?src=github-internships) | National Laboratory of the Rockies | Golden, CO | $57,900–$95,500/yr |  | Nov 30 |

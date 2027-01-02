@@ -1,10 +1,10 @@
 # Junior and associate cybersecurity jobs
 
-136 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated January 1, 2027. Internships and new grad jobs are on the [first page](README.md).
+134 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated January 2, 2027. Internships and new grad jobs are on the [first page](README.md).
 
 Just graduated? [See graduate roles with application links](README.md#graduate-roles-with-application-links).
 
-## United States (92)
+## United States (90)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -21,13 +21,11 @@ Just graduated? [See graduate roles with application links](README.md#graduate-r
 | [Cyber Defense- Disaster Recovery - Operational Resilience- Experienced Associate](https://cyberjobs.cc/jobs/cyber-defense-disaster-recovery-operational-resilience-experienced-associate-f502d78ca4bf?src=github-internships) | PwC | NY-New York; FL-Tampa; IL-Chicago; DC-Washington; TX-Dallas… | $63,000–$140,000/yr |  | Dec 22 |
 | [Oracle Application Security & Controls - Experienced Associate](https://cyberjobs.cc/jobs/oracle-application-security-controls-experienced-associate-d11d4d2f24a7?src=github-internships) | PwC | GA-Atlanta; FL-Tampa; NC-Charlotte; TX-Austin; IL-Chicago;… | $63,000–$140,000/yr |  | Dec 22 |
 | [Junior DevSecOps Engineer (TS/SCI)](https://cyberjobs.cc/jobs/junior-devsecops-engineer-ts-sci-94ffc6285a36?src=github-internships) | Vantor | Herndon, VA | $115,000–$155,000/yr | TS/SCI with polygraph, held already | Dec 22 |
-| [Security Engineer I, CLS Application Security](https://cyberjobs.cc/jobs/security-engineer-i-cls-application-security-1e2594121bd1?src=github-internships) | Amazon | Irvine, CA, United States | $136,000–$184,000/yr |  | Dec 21 |
 | [Cybersecurity - Information Systems Security Officer (ISSO) / Security Operations Center…](https://cyberjobs.cc/jobs/cybersecurity-information-systems-security-officer-isso-security-operations-6aec79fb5a5c?src=github-internships) | Boeing | USA - Berkeley, MO | $86,700–$117,300/yr | Top Secret, held already; No visa sponsorship | Dec 21 |
 | [DevSecOps Software Engineer, Phantom Works (Associate or Experienced)](https://cyberjobs.cc/jobs/devsecops-software-engineer-phantom-works-associate-or-experienced-739f8b58b7a4?src=github-internships) | Boeing via hackajob | Saint Charles, United States | $91,800–$124,200/yr | Secret, eligible to obtain; No visa sponsorship | Dec 21 |
 | [Operational Technology Cybersecurity Engineer I](https://cyberjobs.cc/jobs/operational-technology-cybersecurity-engineer-i-a1fcb637cf5c?src=github-internships) | Emerson | Escazú, San José, Costa Rica |  |  | Dec 18 |
 | [Security Analyst I - Data and AI Security](https://cyberjobs.cc/jobs/security-analyst-i-data-and-ai-security-def5ef3a45d1?src=github-internships) | Mortenson | Minneapolis, MN, United States | $79,300–$119,100/yr | No visa sponsorship | Dec 18 |
 | [Security Analyst I - Security Engineering and Architecture](https://cyberjobs.cc/jobs/security-analyst-i-security-engineering-and-architecture-940d4c85cdc9?src=github-internships) | Mortenson | Minneapolis, MN, United States | $79,300–$119,100/yr | No visa sponsorship | Dec 18 |
-| [Data Engineer I, Veritas, Security Tools Foundation](https://cyberjobs.cc/jobs/data-engineer-i-veritas-security-tools-foundation-1306e15cda04?src=github-internships) | Amazon | Austin, TX +5 more | $101,300–$160,000/yr |  | Dec 17 |
 | [Application Security Engineer Junior](https://cyberjobs.cc/jobs/application-security-engineer-junior-aff6e951b1e0?src=github-internships) | GDIT | Ashburn, VA, US | $91,800–$124,200/yr | Public Trust, held already | Dec 17 |
 | [Network Security Engineer Junior](https://cyberjobs.cc/jobs/network-security-engineer-junior-b28108c8989a?src=github-internships) | GDIT | Ashburn, VA, US | $85,425–$115,575/yr | Public Trust, held already | Dec 17 |
 | [Security Engineer I, RTA Security Engineering](https://cyberjobs.cc/jobs/security-engineer-i-rta-security-engineering-2fa1aeaf8fa0?src=github-internships) | Amazon | Austin, TX +5 more | $136,000–$184,000/yr |  | Dec 16 |
