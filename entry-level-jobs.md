@@ -1,10 +1,10 @@
 # Junior and associate cybersecurity jobs
 
-134 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated January 2, 2027. Internships and new grad jobs are on the [first page](README.md).
+132 jobs whose title says junior, associate, entry level or first tier, the newest first. Updated January 2, 2027. Internships and new grad jobs are on the [first page](README.md).
 
 Just graduated? [See graduate roles with application links](README.md#graduate-roles-with-application-links).
 
-## United States (90)
+## United States (88)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -14,7 +14,6 @@ Just graduated? [See graduate roles with application links](README.md#graduate-r
 | [Associate Information Security Engineer](https://cyberjobs.cc/jobs/associate-information-security-engineer-770401ff3ce1?src=github-internships) | Mayo Clinic | Rochester, MN, United States | $80,184–$112,257/yr | No visa sponsorship | Dec 28 |
 | [Cyber Analyst I - ISSO](https://cyberjobs.cc/jobs/cyber-analyst-i-isso-b7bae34a8d7a?src=github-internships) | BAE Systems | Broomfield, CO +3 more | $64,926–$110,374/yr | TS/SCI with polygraph, held already | Dec 27 |
 | [IT Security Analyst I](https://cyberjobs.cc/jobs/it-security-analyst-i-4f488f9f296f?src=github-internships) | Sprouts Farmers Market | Phoenix, AZ, United States |  |  | Dec 25 |
-| [Security Operations Center (SOC) Analyst, L1](https://cyberjobs.cc/jobs/security-operations-center-soc-analyst-l1-7d671788b2cf?src=github-internships) | Legato Security | Salt Lake City, Utah, United States |  |  | Dec 24 |
 | [Associate Cybersecurity Analyst - Roy Utah](https://cyberjobs.cc/jobs/associate-cybersecurity-analyst-roy-utah-842659c66df6?src=github-internships) | Northrop Grumman | United States-Utah-Roy | $81,500–$122,000/yr | Top Secret, held already | Dec 24 |
 | [Associate Cyber Simulation and Assessment Engineer (Temporary)](https://cyberjobs.cc/jobs/associate-cyber-simulation-and-assessment-engineer-temporary-6c63b56d6024?src=github-internships) | Carnegie Mellon Software Engineering In… | Pittsburgh, PA |  | Clearance, eligible to obtain | Dec 23 |
 | [Associate Cyber Simulation and Assessment Engineer (Temporary)](https://cyberjobs.cc/jobs/associate-cyber-simulation-and-assessment-engineer-temporary-19aa906c2bff?src=github-internships) | Carnegie Mellon University | Pittsburgh, PA |  | Clearance, eligible to obtain | Dec 23 |
@@ -22,7 +21,6 @@ Just graduated? [See graduate roles with application links](README.md#graduate-r
 | [Oracle Application Security & Controls - Experienced Associate](https://cyberjobs.cc/jobs/oracle-application-security-controls-experienced-associate-d11d4d2f24a7?src=github-internships) | PwC | GA-Atlanta; FL-Tampa; NC-Charlotte; TX-Austin; IL-Chicago;… | $63,000–$140,000/yr |  | Dec 22 |
 | [Junior DevSecOps Engineer (TS/SCI)](https://cyberjobs.cc/jobs/junior-devsecops-engineer-ts-sci-94ffc6285a36?src=github-internships) | Vantor | Herndon, VA | $115,000–$155,000/yr | TS/SCI with polygraph, held already | Dec 22 |
 | [Cybersecurity - Information Systems Security Officer (ISSO) / Security Operations Center…](https://cyberjobs.cc/jobs/cybersecurity-information-systems-security-officer-isso-security-operations-6aec79fb5a5c?src=github-internships) | Boeing | USA - Berkeley, MO | $86,700–$117,300/yr | Top Secret, held already; No visa sponsorship | Dec 21 |
-| [DevSecOps Software Engineer, Phantom Works (Associate or Experienced)](https://cyberjobs.cc/jobs/devsecops-software-engineer-phantom-works-associate-or-experienced-739f8b58b7a4?src=github-internships) | Boeing via hackajob | Saint Charles, United States | $91,800–$124,200/yr | Secret, eligible to obtain; No visa sponsorship | Dec 21 |
 | [Operational Technology Cybersecurity Engineer I](https://cyberjobs.cc/jobs/operational-technology-cybersecurity-engineer-i-a1fcb637cf5c?src=github-internships) | Emerson | Escazú, San José, Costa Rica |  |  | Dec 18 |
 | [Security Analyst I - Data and AI Security](https://cyberjobs.cc/jobs/security-analyst-i-data-and-ai-security-def5ef3a45d1?src=github-internships) | Mortenson | Minneapolis, MN, United States | $79,300–$119,100/yr | No visa sponsorship | Dec 18 |
 | [Security Analyst I - Security Engineering and Architecture](https://cyberjobs.cc/jobs/security-analyst-i-security-engineering-and-architecture-940d4c85cdc9?src=github-internships) | Mortenson | Minneapolis, MN, United States | $79,300–$119,100/yr | No visa sponsorship | Dec 18 |
